@@ -34,7 +34,7 @@ export default function ContactForm() {
       if (!res.ok) throw new Error("Failed to send");
       setSubmitted(true);
     } catch {
-      setError("Something went wrong. Please try again or email us directly at info@evokewellness.net.");
+      setError("Something went wrong. Please try again or email us directly at evokewellness719@gmail.com.");
     } finally {
       setSending(false);
     }
