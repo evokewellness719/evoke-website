@@ -10,9 +10,9 @@ const BOOK_URL = "https://secure.gethealthie.com/users/sign_in";
 
 const services = [
   {
-    eyebrow: "Naturopathic Care",
+    eyebrow: "Holistic Wellness",
     title: "Consultations",
-    desc: "A comprehensive intake — your health history, lifestyle, stress, diet, and goals — followed by a personalized protocol built around botanical medicine and clinical evidence. In person or virtual.",
+    desc: "A thoughtful first conversation — your lifestyle, stress, diet, and goals — followed by a personalized wellness plan rooted in herbal traditions, everyday habits, and current research. In person or virtual.",
     href: BOOK_URL,
     external: true,
     cta: "Book a consultation",
@@ -20,7 +20,7 @@ const services = [
   {
     eyebrow: "Mental Health",
     title: "Mental Health & Wellness",
-    desc: "Therapeutic arts, neurographic art, and wellness coaching with Caitlin, QBHA — creative, compassionate support that meets you exactly where you are.",
+    desc: "Creative arts, neurographic art, and wellness coaching with Caitlin, QBHA — compassionate, whole-person support that meets you exactly where you are.",
     href: "/mental-health",
     cta: "Learn more",
   },
@@ -75,6 +75,14 @@ export default function Services() {
               </Link>
             );
           })}
+        </div>
+      </section>
+
+      <section className="pb-4 bg-white">
+        <div className="max-w-3xl mx-auto px-6 text-center">
+          <p className="text-brown-500 text-xs leading-relaxed">
+            EVOKE Wellness offers general wellness education and support. Our services and products are not intended to diagnose, treat, cure, or prevent any disease, and they do not replace care from your physician or other qualified healthcare provider. Please talk with your healthcare provider about your individual needs.
+          </p>
         </div>
       </section>
 

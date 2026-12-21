@@ -9,6 +9,7 @@ const links = [
   { href: "/services", label: "Services" },
   // HIDDEN Dec 21, 2026 per Joe: Local Loyalty Link references hidden, not deleted. Uncomment to restore.
   // { href: "/loyalty", label: "Loyalty Link" },
+  { href: "/events", label: "Events" },
   { href: "/blog", label: "Blog" },
   { href: "/about", label: "About" },
 ];
@@ -37,7 +38,7 @@ export default function Navbar() {
         <Link href="/" aria-label="EVOKE Wellness home">
           <Image
             src="/evoke-logo.webp"
-            alt="EVOKE Wellness"
+            alt="EVOKE Wellness logo"
             width={56}
             height={56}
             className="object-contain"

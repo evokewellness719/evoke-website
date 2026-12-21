@@ -46,7 +46,8 @@ export default function RootLayout({
     },
     "sameAs": [
       "https://www.instagram.com/evoke_wellness719/",
-      "https://www.facebook.com/profile.php?id=61580707843038"
+      "https://www.facebook.com/profile.php?id=61580707843038",
+      "https://shopevoke.net/"
     ]
   };
 

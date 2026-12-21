@@ -6,24 +6,25 @@ export default function sitemap() {
   const base = "https://evokewellness.net";
 
   const staticPages = [
-    { url: base, lastModified: new Date(), priority: 1.0 },
-    { url: `${base}/about`, lastModified: new Date(), priority: 0.8 },
-    { url: `${base}/services`, lastModified: new Date(), priority: 0.9 },
-    { url: `${base}/mental-health`, lastModified: new Date(), priority: 0.8 },
-    { url: `${base}/rooted`, lastModified: new Date(), priority: 0.8 },
+    { url: base, lastModified: new Date(), priority: 1.0, changeFrequency: "weekly" },
+    { url: `${base}/about`, lastModified: new Date(), priority: 0.8, changeFrequency: "monthly" },
+    { url: `${base}/services`, lastModified: new Date(), priority: 0.9, changeFrequency: "weekly" },
+    { url: `${base}/mental-health`, lastModified: new Date(), priority: 0.8, changeFrequency: "monthly" },
+    { url: `${base}/rooted`, lastModified: new Date(), priority: 0.8, changeFrequency: "monthly" },
     // HIDDEN Dec 21, 2026 per Joe: loyalty pages unlisted, not deleted. Uncomment to restore.
-    // { url: `${base}/loyalty`, lastModified: new Date(), priority: 0.8 },
-    // { url: `${base}/loyalty/partner`, lastModified: new Date(), priority: 0.7 },
-    { url: `${base}/blog`, lastModified: new Date(), priority: 0.9 },
-    { url: `${base}/events`, lastModified: new Date(), priority: 0.8 },
-    { url: `${base}/contact`, lastModified: new Date(), priority: 0.7 },
-    { url: `${base}/faq`, lastModified: new Date(), priority: 0.6 },
+    // { url: `${base}/loyalty`, lastModified: new Date(), priority: 0.8, changeFrequency: "monthly" },
+    // { url: `${base}/loyalty/partner`, lastModified: new Date(), priority: 0.7, changeFrequency: "monthly" },
+    { url: `${base}/blog`, lastModified: new Date(), priority: 0.9, changeFrequency: "weekly" },
+    { url: `${base}/events`, lastModified: new Date(), priority: 0.8, changeFrequency: "monthly" },
+    { url: `${base}/contact`, lastModified: new Date(), priority: 0.7, changeFrequency: "monthly" },
+    { url: `${base}/faq`, lastModified: new Date(), priority: 0.6, changeFrequency: "monthly" },
   ];
 
   const blogPages = getPublishedPosts().map((post) => ({
     url: `${base}/blog/${post.slug}`,
     lastModified: new Date(post.date),
     priority: 0.7,
+    changeFrequency: "monthly",
   }));
 
   return [...staticPages, ...blogPages];

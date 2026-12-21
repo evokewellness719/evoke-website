@@ -17,8 +17,8 @@ const offerings = [
   {
     href: "/services",
     eyebrow: "Services",
-    title: "Naturopathic & Mental Wellness",
-    desc: "Personalized consultations, therapeutic arts, and wellness coaching that honor body, mind, and spirit together.",
+    title: "Holistic & Mental Wellness",
+    desc: "Personalized consultations, creative arts, and wellness coaching that honor body, mind, and spirit together.",
     cta: "Explore services",
   },
   {
@@ -39,7 +39,7 @@ const pillars = [
 const reviews = [
   {
     name: "Katrin Renyer",
-    text: "Joe is the absolute best. His continued intention to broaden his knowledge and optimize his products shines through all of the rest. His teas have worked wonders on my hormonal imbalances.",
+    text: "Joe is the absolute best. His continued intention to broaden his knowledge and optimize his products shines through all of the rest.",
   },
   {
     name: "Rachelle Saint Jean",

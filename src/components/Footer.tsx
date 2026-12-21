@@ -28,13 +28,13 @@ export default function Footer() {
         <div className="md:col-span-5">
           <Image
             src="/evoke-logo.webp"
-            alt="EVOKE Wellness"
+            alt="EVOKE Wellness logo"
             width={96}
             height={96}
             className="object-contain mb-4"
           />
           <p className="text-brown-600 text-sm leading-relaxed max-w-xs">
-            Integrated healing for your whole self — naturopathic care, mental wellness, and spiritual community in Colorado Springs.
+            Integrated healing for your whole self — holistic wellness, mental wellness, and spiritual community in Colorado Springs.
           </p>
         </div>
 
