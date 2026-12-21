@@ -39,9 +39,9 @@ export default function Navbar() {
           <Image
             src="/evoke-logo.webp"
             alt="EVOKE Wellness logo"
-            width={56}
-            height={56}
-            className="object-contain"
+            width={64}
+            height={64}
+            className="object-contain [filter:brightness(2.7)_contrast(1.05)_drop-shadow(0_0_10px_rgba(201,151,95,0.35))]"
             priority
           />
         </Link>
