@@ -7,7 +7,8 @@ import Image from "next/image";
 const links = [
   { href: "https://shopevoke.net/", label: "Shop", external: true },
   { href: "/services", label: "Services" },
-  { href: "/loyalty", label: "Loyalty Link" },
+  // HIDDEN Dec 21, 2026 per Joe: Local Loyalty Link references hidden, not deleted. Uncomment to restore.
+  // { href: "/loyalty", label: "Loyalty Link" },
   { href: "/blog", label: "Blog" },
   { href: "/about", label: "About" },
 ];

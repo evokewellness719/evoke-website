@@ -1,4 +1,8 @@
 import Link from "next/link";
+import { notFound } from "next/navigation";
+
+// HIDDEN Dec 21, 2026 per Joe: Local Loyalty Link hidden, not deleted. Set to true to restore this page.
+const SHOW_LOCAL_LOYALTY_LINK = false;
 
 export const metadata = {
   title: "Partner With the Local Loyalty Link | EVOKE Wellness",
@@ -6,7 +10,7 @@ export const metadata = {
     "Join the Local Loyalty Link — a visibility and marketing program for Colorado Springs businesses that want to stay top of mind with locals year-round.",
 };
 
-const CONTACT_EMAIL = "info@evokewellness.net";
+const CONTACT_EMAIL = "evokewellness719@gmail.com";
 const MAILTO = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Local Loyalty Link — Partner Inquiry")}`;
 
 const perks = [
@@ -37,6 +41,7 @@ const included = [
 ];
 
 export default function Partner() {
+  if (!SHOW_LOCAL_LOYALTY_LINK) notFound();
   return (
     <>
       {/* Hero */}

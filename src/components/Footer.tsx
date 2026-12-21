@@ -12,8 +12,9 @@ const explore = [
 
 const community = [
   { href: "/events", label: "Events" },
-  { href: "/loyalty", label: "The Local Loyalty Link" },
-  { href: "/loyalty/partner", label: "Partner With Us" },
+  // HIDDEN Dec 21, 2026 per Joe: Local Loyalty Link references hidden, not deleted. Uncomment to restore.
+  // { href: "/loyalty", label: "The Local Loyalty Link" },
+  // { href: "/loyalty/partner", label: "Partner With Us" },
   { href: "/faq", label: "FAQ" },
   { href: "/contact", label: "Contact" },
 ];

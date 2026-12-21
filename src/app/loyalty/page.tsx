@@ -1,5 +1,9 @@
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import Image from "next/image";
+
+// HIDDEN Dec 21, 2026 per Joe: Local Loyalty Link hidden, not deleted. Set to true to restore this page.
+const SHOW_LOCAL_LOYALTY_LINK = false;
 
 export const metadata = {
   title: "The Local Loyalty Link | EVOKE Wellness",
@@ -82,6 +86,7 @@ const steps = [
 ];
 
 export default function Loyalty() {
+  if (!SHOW_LOCAL_LOYALTY_LINK) notFound();
   return (
     <>
       {/* Hero */}

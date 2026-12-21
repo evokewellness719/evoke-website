@@ -227,7 +227,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Loyalty teaser */}
+      {/* HIDDEN Dec 21, 2026 per Joe: Local Loyalty Link teaser hidden, not deleted. Change false to true to restore. */}
+      {false && (
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-6">
           <div className="bg-cream-50 border border-cream-200 rounded-2xl px-8 py-10 md:px-12 flex flex-col md:flex-row md:items-center gap-8">
@@ -247,6 +248,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      )}
 
       {/* CTA */}
       <section className="py-28 bg-cream-50">

@@ -22,10 +22,11 @@ const faqs = [
     q: "Do you accept insurance?",
     a: "We currently operate on a self-pay basis. Many clients submit receipts to their insurance for potential reimbursement depending on their plan. We're happy to provide documentation to assist with that process.",
   },
-  {
-    q: "What is The Local Loyalty Link?",
-    a: "A free digital loyalty pass for Colorado locals. Scan a QR code at any participating business, keep the card in your Apple or Google Wallet, and unlock rewards — typically 7% off — at partner businesses across Old Colorado City.",
-  },
+  // HIDDEN Dec 21, 2026 per Joe: Local Loyalty Link FAQ hidden, not deleted. Uncomment to restore.
+  // {
+  // q: "What is The Local Loyalty Link?",
+  // a: "A free digital loyalty pass for Colorado locals. Scan a QR code at any participating business, keep the card in your Apple or Google Wallet, and unlock rewards — typically 7% off — at partner businesses across Old Colorado City.",
+  // },
   {
     q: "Are your herbal products safe to use on my own?",
     a: "Many products are suitable for general use, but we always recommend a consultation before starting any new protocol — especially if you're managing a health condition or taking medications. Our team is here to guide you.",

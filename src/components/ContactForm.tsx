@@ -73,7 +73,7 @@ export default function ContactForm() {
           <option>General Inquiry</option>
           <option>Appointment Question</option>
           <option>Product Question</option>
-          <option>Loyalty Link Partnership</option>
+          {/* HIDDEN Dec 21, 2026 per Joe: <option>Loyalty Link Partnership</option> */}
           <option>Other</option>
         </select>
       </div>

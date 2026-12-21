@@ -925,7 +925,7 @@ export const blogPosts: BlogPost[] = [
 <h2>A Spiritual Note</h2>
 <p>The Taoists didn't call reishi the spirit mushroom because it made them feel invincible. They called it that because it made them feel <em>settled</em> — calm enough to sit, breathe, and pay attention. As the year begins its turn inward, that might be the medicine we need most.</p>
 
-<p><em>Reishi is available at <a href="https://shopevoke.net/">Shop EVOKE Wellness</a>, and our Loyalty Link partner Mush Love, Tee carries a beautiful selection of medicinal mushrooms just down the street.</em></p>
+<p><em>Reishi is available at <a href="https://shopevoke.net/">Shop EVOKE Wellness</a>, and Mush Love, Tee carries <!-- HIDDEN Dec 21 2026: was 'our Loyalty Link partner Mush Love, Tee' --> a beautiful selection of medicinal mushrooms just down the street.</em></p>
     `,
   },
   {

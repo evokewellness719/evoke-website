@@ -11,8 +11,9 @@ export default function sitemap() {
     { url: `${base}/services`, lastModified: new Date(), priority: 0.9 },
     { url: `${base}/mental-health`, lastModified: new Date(), priority: 0.8 },
     { url: `${base}/rooted`, lastModified: new Date(), priority: 0.8 },
-    { url: `${base}/loyalty`, lastModified: new Date(), priority: 0.8 },
-    { url: `${base}/loyalty/partner`, lastModified: new Date(), priority: 0.7 },
+    // HIDDEN Dec 21, 2026 per Joe: loyalty pages unlisted, not deleted. Uncomment to restore.
+    // { url: `${base}/loyalty`, lastModified: new Date(), priority: 0.8 },
+    // { url: `${base}/loyalty/partner`, lastModified: new Date(), priority: 0.7 },
     { url: `${base}/blog`, lastModified: new Date(), priority: 0.9 },
     { url: `${base}/events`, lastModified: new Date(), priority: 0.8 },
     { url: `${base}/contact`, lastModified: new Date(), priority: 0.7 },
