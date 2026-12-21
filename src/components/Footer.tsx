@@ -29,9 +29,9 @@ export default function Footer() {
           <Image
             src="/evoke-logo.webp"
             alt="EVOKE Wellness logo"
-            width={96}
-            height={96}
-            className="object-contain mb-4"
+            width={112}
+            height={112}
+            className="object-contain mb-4 [filter:brightness(2.7)_contrast(1.05)_drop-shadow(0_0_14px_rgba(201,151,95,0.35))]"
           />
           <p className="text-parchment-100/70 text-sm leading-relaxed max-w-xs">
             Integrated healing for your whole self — herbal apothecary, holistic wellness, and spiritual community in Colorado Springs. The beginning of Evoke Industries.
