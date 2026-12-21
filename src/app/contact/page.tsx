@@ -1,8 +1,8 @@
 import ContactForm from "@/components/ContactForm";
 
 export const metadata = {
-  title: "Contact | EVOKE Wellness",
-  description: "Get in touch with EVOKE Wellness in Colorado Springs — send a message, email, book, or visit.",
+  title: "Contact EVOKE Wellness | Colorado Springs, CO",
+  description: "Contact EVOKE Wellness, a growing integrated-healing practice in Old Colorado City, Colorado Springs — herbal apothecary, whole-person wellness, and community. Email evokewellness719@gmail.com. Not affiliated with any addiction-treatment chain.",
 };
 
 const BOOK_URL = "https://secure.gethealthie.com/users/sign_in";

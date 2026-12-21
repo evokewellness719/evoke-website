@@ -84,13 +84,13 @@ export default function Home() {
       <section className="pt-44 pb-28 bg-cream-50">
         <div className="max-w-3xl mx-auto px-6 text-center">
           <p className="text-gold-600 text-xs font-medium tracking-[0.3em] uppercase mb-6">
-            EVOKE Wellness · Colorado Springs
+            EVOKE Wellness · Integrated Healing · Old Colorado City, Colorado Springs
           </p>
           <h1 className="font-serif text-5xl md:text-7xl text-brown-800 leading-[1.05] mb-6">
             Integrated Healing
           </h1>
           <p className="text-brown-600 text-lg md:text-xl leading-relaxed max-w-xl mx-auto mb-10">
-            Naturopathic care, mental wellness, and spiritual community — brought together so every part of you is cared for.
+            Integrated healing in Old Colorado City, Colorado Springs — herbal apothecary, handcrafted teas and botanical products, whole-person wellness support, and community through Rooted in Integration, brought together so every part of you is cared for.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a

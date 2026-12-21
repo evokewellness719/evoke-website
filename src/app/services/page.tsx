@@ -1,9 +1,9 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "Services | EVOKE Wellness",
+  title: "Holistic Wellness Services in Colorado Springs, CO | EVOKE Wellness",
   description:
-    "Naturopathic consultations, mental health & wellness support, and spiritual community — integrated care in Colorado Springs.",
+    "Integrated-healing and holistic wellness services in Old Colorado City, Colorado Springs — wellness consultations, herbal apothecary and botanical products, whole-person support, and community. Not affiliated with any addiction-treatment chain.",
 };
 
 const BOOK_URL = "https://secure.gethealthie.com/users/sign_in";
