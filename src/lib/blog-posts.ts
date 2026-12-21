@@ -1232,6 +1232,154 @@ export const blogPosts: BlogPost[] = [
 <p><em>Burdock root is available at <a href="https://shopevoke.net/">Shop EVOKE Wellness</a>.</em></p>
     `,
   },
+  {
+    slug: "herb-of-the-week-rose-petal",
+    title: "Herb of the Week: Rose Petal — Softness Is a Practice",
+    date: "2026-10-03",
+    category: "Herb of the Week",
+    excerpt:
+      "Rose petals bring color, fragrance, and a gentle reminder to slow down as the light changes in Old Colorado City.",
+    content: `
+<p>Early October asks something different of us. The garden is letting go, the mornings carry a bite, and many of us are still moving at summer speed. Rose petal is our invitation to soften without stopping.</p>
+<h2>Why We Reach for Rose</h2>
+<p>Rose has a long history in teas, foods, baths, and celebrations across many cultures. Its flavor is floral and lightly astringent, and its fragrance is part of the experience. At EVOKE, we think of rose less as a quick fix and more as a pause you can taste.</p>
+<h2>Simple Ways to Enjoy It</h2>
+<ul><li><strong>Tea:</strong> Steep a small handful of dried petals in hot water for five to eight minutes. Try it alone first, then with lemon balm or mint if you enjoy blends.</li><li><strong>Bath soak:</strong> Add petals to warm bath water or a muslin bag for a fragrant evening ritual.</li><li><strong>Kitchen:</strong> Sprinkle food-grade petals over desserts, salads, or a cup of cocoa for color and aroma.</li></ul>
+<h2>A Seasonal Practice</h2>
+<p>Make one cup without multitasking. Notice the color, the scent, and the temperature. Whole-person wellness often begins with attention, not another item on a to-do list.</p>
+<p><em>Questions about choosing herbs for your home apothecary? Reach us at evokewellness719@gmail.com.</em></p>
+    `,
+  },
+  {
+    slug: "fall-tea-rituals-old-colorado-city",
+    title: "Fall Tea Rituals for Shorter Days in Old Colorado City",
+    date: "2026-10-17",
+    category: "Seasonal Wellness",
+    excerpt:
+      "A warm mug, a slower evening, and a few simple ways to make tea part of your fall rhythm.",
+    content: `
+<p>By mid-October, the walk home feels different. Leaves collect along Colorado Avenue, the sun leaves earlier, and a warm drink starts to sound less like a treat and more like a transition.</p>
+<h2>Build a Transition, Not Just a Beverage</h2>
+<p>A tea ritual can mark the space between work and home. Put the kettle on, change your clothes, dim one light, and let the first few sips happen before email or news. The ritual is the boundary.</p>
+<h2>Three Blends to Explore</h2>
+<ul><li><strong>Bright afternoon:</strong> Spearmint and lemon balm for a fresh, citrus-herbal cup.</li><li><strong>Cozy evening:</strong> Chamomile and rose petal for a floral, mellow flavor.</li><li><strong>Warming kitchen cup:</strong> Ginger and cinnamon for spice and depth.</li></ul>
+<p>Start with one teaspoon of dried herbs per cup, steep covered, and adjust to your taste. Covering the mug helps keep the aromatic steam in the cup instead of the room.</p>
+<h2>Community Is Part of Wellness</h2>
+<p>Through Rooted in Integration, we keep coming back to the same idea: people do better when they are connected. Invite a neighbor for tea. Share a blend. Let wellness be social, not solitary.</p>
+<p><em>Visit us in Old Colorado City or write to evokewellness719@gmail.com to talk teas.</em></p>
+    `,
+  },
+  {
+    slug: "herb-of-the-week-oat-straw",
+    title: "Herb of the Week: Oat Straw — Nourishment for Busy Seasons",
+    date: "2026-10-31",
+    category: "Herb of the Week",
+    excerpt:
+      "Oat straw is a mild, mineral-rich traditional tea herb that fits the slower, steadier side of fall.",
+    content: `
+<p>Not every herb announces itself with a strong flavor. Oat straw, the green tops of the oat plant harvested before the grain matures, is mild, grassy, and easy to include in everyday tea blends.</p>
+<h2>A Traditional Nourishing Herb</h2>
+<p>Herbalists have long included oat straw in nourishing infusions, often alongside nettle, red clover, or lemon balm. It is valued as a food-like herb rather than a dramatic intervention.</p>
+<h2>How to Brew It</h2>
+<p>For a stronger infusion, place a generous handful of dried oat straw in a quart jar, fill with hot water, cover, and let it steep for several hours or overnight. Strain and refrigerate. The result is smooth and mild enough to blend with mint or hibiscus.</p>
+<h2>Make It Yours</h2>
+<ul><li>Add cinnamon for warmth.</li><li>Add rose petal for fragrance.</li><li>Pour over ice with lemon for a bright afternoon drink.</li></ul>
+<p>As always, check with a qualified health professional about herbs if you are pregnant, nursing, taking medication, or managing a health condition.</p>
+<p><em>Building a home tea shelf? We are happy to help you choose a few versatile staples.</em></p>
+    `,
+  },
+  {
+    slug: "herb-of-the-week-marshmallow-root",
+    title: "Herb of the Week: Marshmallow Root — Gentle, Soothing, and Old as the Apothecary",
+    date: "2026-11-14",
+    category: "Herb of the Week",
+    excerpt:
+      "Marshmallow root makes a silky cold infusion and has a long traditional place in herbal kitchens.",
+    content: `
+<p>Marshmallow root has nothing to do with campfire candy, although the original confection was once made with the plant. The root is known for mucilage, the slippery plant fiber that gives a cold infusion its silky texture.</p>
+<h2>Why Texture Matters</h2>
+<p>In herbal tradition, demulcent herbs are appreciated for their soft, coating quality. Marshmallow root is often prepared as a cold infusion rather than a hot tea so that texture can develop.</p>
+<h2>Cold Infusion, Step by Step</h2>
+<ul><li>Add one to two tablespoons of cut root to a quart of cool water.</li><li>Cover and let it sit for four to eight hours.</li><li>Strain, refrigerate, and enjoy within a day or two.</li></ul>
+<p>The flavor is mild and slightly sweet. Blend it with peppermint, licorice root, or a little honey if you like.</p>
+<h2>A Note on Care</h2>
+<p>Because mucilage can affect how other substances are absorbed, people who take medication should ask a pharmacist or qualified health professional about timing. Herbal education should always include context.</p>
+<p><em>Curious about traditional preparations? Ask us at evokewellness719@gmail.com.</em></p>
+    `,
+  },
+  {
+    slug: "gratitude-and-grounding-rooted-in-integration",
+    title: "Gratitude and Grounding: A Rooted in Integration Reflection",
+    date: "2026-11-28",
+    category: "Seasonal Wellness",
+    excerpt:
+      "As the year turns toward winter, gratitude works best when it is specific, shared, and grounded in daily life.",
+    content: `
+<p>Late November can hold a lot at once: celebration, grief, travel, work, family, and the pressure to make everything meaningful. At Rooted in Integration, we practice a smaller kind of gratitude.</p>
+<h2>Make It Specific</h2>
+<p>Instead of a long list, name one person, one place, and one ordinary moment from the week. A neighbor who waved. A trail under Pikes Peak. The first quiet cup of tea before anyone needed anything.</p>
+<h2>Share It Out Loud</h2>
+<p>Gratitude becomes community when it is spoken. Tell the person. Leave the note. Thank the volunteer, the teacher, the driver, the friend who listened. Connection is not an extra in whole-person wellness; it is part of the foundation.</p>
+<h2>Ground the Body Too</h2>
+<ul><li>Step outside for morning light.</li><li>Take a short walk after a meal.</li><li>Make a warm drink and sit down to finish it.</li><li>Put one evening on the calendar with nothing planned.</li></ul>
+<p>However this season finds you, you do not have to carry it alone. That is what community is for.</p>
+    `,
+  },
+  {
+    slug: "herb-of-the-week-white-pine",
+    title: "Herb of the Week: White Pine — A Walk in the Winter Woods",
+    date: "2026-12-05",
+    category: "Herb of the Week",
+    excerpt:
+      "White pine needles make a bright, resinous tea and carry the scent of Colorado winter indoors.",
+    content: `
+<p>December in Colorado has a scent: cold air, wood smoke, and pine. White pine needle tea brings a little of that landscape into the kitchen.</p>
+<h2>Flavor First</h2>
+<p>Properly identified white pine needles make a tea that is bright, citrusy, and resinous. It pairs well with rose hips, orange peel, or a touch of honey.</p>
+<h2>Identification Matters</h2>
+<p>Never harvest or brew a conifer you cannot identify with confidence. Some evergreen species are not appropriate for tea. When in doubt, buy from a knowledgeable source and ask questions. Respect for the plant includes knowing exactly what it is.</p>
+<h2>A Winter Ritual</h2>
+<p>Steep a small handful of dried needles in hot water, covered, for ten to fifteen minutes. Drink it by a window. Let the season be quiet for a minute before the calendar fills again.</p>
+<p>People who are pregnant or taking medication should check with a qualified health professional before using herbal products.</p>
+<p><em>Seasonal teas are on our shelves in Old Colorado City. Questions: evokewellness719@gmail.com.</em></p>
+    `,
+  },
+  {
+    slug: "winter-home-apothecary-basics",
+    title: "Winter Home Apothecary Basics: Start Small, Use What You Have",
+    date: "2026-12-12",
+    category: "Seasonal Wellness",
+    excerpt:
+      "You do not need forty jars to begin. A few versatile herbs, good storage, and clear labels go a long way.",
+    content: `
+<p>A home apothecary can look intimidating online. Rows of matching jars are beautiful, but they are not the starting point. Start with what you will actually use.</p>
+<h2>Five Versatile Staples</h2>
+<ul><li><strong>Peppermint</strong> for a bright, familiar tea.</li><li><strong>Chamomile</strong> for a floral evening cup.</li><li><strong>Ginger</strong> for warming kitchen blends.</li><li><strong>Rose petal</strong> for fragrance, baths, and desserts.</li><li><strong>Oat straw</strong> for mild, nourishing infusions.</li></ul>
+<h2>Store Them Well</h2>
+<p>Keep dried herbs in sealed containers away from heat, steam, and direct light. Label every jar with the herb name and the date you bought or harvested it. If an herb has lost its color and scent, it has probably lost much of what made it enjoyable.</p>
+<h2>Learn One Plant at a Time</h2>
+<p>Read about its history, taste it on its own, then try it in a blend. Education and experience belong together. And remember: herbs are not a substitute for medical care. When something is serious or persistent, seek qualified care.</p>
+<p><em>Want help choosing your first five? Write to evokewellness719@gmail.com.</em></p>
+    `,
+  },
+  {
+    slug: "closing-the-year-with-intention",
+    title: "Closing the Year With Intention, Not Pressure",
+    date: "2026-12-19",
+    category: "Seasonal Wellness",
+    excerpt:
+      "A gentle year-end reflection from EVOKE: notice what grew, release what is finished, and choose one next step.",
+    content: `
+<p>The last weeks of December invite reflection, but reflection does not need to become another performance. You do not need a perfect summary of the year. You just need an honest one.</p>
+<h2>Three Questions</h2>
+<ul><li>What did I learn about how I want to live?</li><li>Who helped me feel more connected this year?</li><li>What is one small practice I want to carry into January?</li></ul>
+<h2>Choose Small on Purpose</h2>
+<p>A morning walk. A weekly tea with a friend. Ten minutes of journaling. One community gathering a month through Rooted in Integration. Small practices survive busy seasons because they fit real life.</p>
+<h2>Thank You, Colorado Springs</h2>
+<p>Thank you for visiting the apothecary, asking questions, sharing your stories, and building this community with us in Old Colorado City. Whole-person wellness is not something we hand to people. It is something we practice together.</p>
+<p><em>From all of us at EVOKE Wellness, we wish you a restful close to the year. Reach us at evokewellness719@gmail.com.</em></p>
+    `,
+  },
 ].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
 
 // Posts go live at midnight Mountain time on their date.
