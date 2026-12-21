@@ -10,8 +10,8 @@ const BOOK_URL = "https://secure.gethealthie.com/users/sign_in";
 const items = [
   {
     label: "Email",
-    value: "info@evokewellness.net",
-    href: "mailto:info@evokewellness.net",
+    value: "evokewellness719@gmail.com",
+    href: "mailto:evokewellness719@gmail.com",
     note: "We typically reply within 1–2 business days.",
   },
   {
