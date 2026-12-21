@@ -13,7 +13,7 @@ export async function POST(request: Request) {
     const resend = new Resend(process.env.RESEND_API_KEY);
     const { error } = await resend.emails.send({
       from: "EVOKE Wellness Contact Form <contact@evokewellness.net>",
-      to: process.env.CONTACT_TO_EMAIL ?? "info@evokewellness.net",
+      to: process.env.CONTACT_TO_EMAIL ?? "evokewellness719@gmail.com",
       replyTo: email,
       subject: `[Contact Form] ${subject || "General Inquiry"} — ${firstName} ${lastName}`,
       text: `Name: ${firstName} ${lastName}\nEmail: ${email}\nSubject: ${subject || "General Inquiry"}\n\n${message}`,
