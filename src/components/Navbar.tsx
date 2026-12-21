@@ -26,12 +26,12 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const linkClass = "text-sm font-medium text-brown-700 hover:text-gold-600 transition-colors tracking-wide";
+  const linkClass = "text-sm font-medium text-parchment-100/85 hover:text-copper-300 transition-colors tracking-wide";
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 bg-cream-50/95 backdrop-blur transition-shadow duration-300 ${
-        scrolled ? "shadow-[0_1px_0_0_rgba(94,68,48,0.08)]" : ""
+      className={`fixed top-0 left-0 right-0 z-50 bg-ink/95 backdrop-blur border-b border-white/5 transition-shadow duration-300 ${
+        scrolled ? "shadow-[0_1px_0_0_rgba(201,151,95,0.25)]" : ""
       }`}
     >
       <div className="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
@@ -62,7 +62,7 @@ export default function Navbar() {
             href={BOOK_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-brown-700 text-white text-sm font-medium px-5 py-2.5 rounded-full hover:bg-brown-800 transition-colors"
+            className="bg-copper-400 text-ink text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-copper-300 transition-colors"
           >
             Book Now
           </a>
@@ -74,14 +74,14 @@ export default function Navbar() {
           aria-label="Toggle menu"
           aria-expanded={open}
         >
-          <span className={`block w-6 h-0.5 bg-brown-700 transition-transform ${open ? "rotate-45 translate-y-2" : ""}`} />
-          <span className={`block w-6 h-0.5 bg-brown-700 transition-opacity ${open ? "opacity-0" : ""}`} />
-          <span className={`block w-6 h-0.5 bg-brown-700 transition-transform ${open ? "-rotate-45 -translate-y-2" : ""}`} />
+          <span className={`block w-6 h-0.5 bg-parchment-100 transition-transform ${open ? "rotate-45 translate-y-2" : ""}`} />
+          <span className={`block w-6 h-0.5 bg-parchment-100 transition-opacity ${open ? "opacity-0" : ""}`} />
+          <span className={`block w-6 h-0.5 bg-parchment-100 transition-transform ${open ? "-rotate-45 -translate-y-2" : ""}`} />
         </button>
       </div>
 
       {open && (
-        <div className="md:hidden bg-cream-50 border-t border-cream-200 px-6 pb-6">
+        <div className="md:hidden bg-ink border-t border-white/10 px-6 pb-6">
           <nav className="flex flex-col pt-2">
             {links.map((l) =>
               l.external ? (
@@ -91,7 +91,7 @@ export default function Navbar() {
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => setOpen(false)}
-                  className="py-3 text-base text-brown-700 border-b border-cream-200"
+                  className="py-3 text-base text-parchment-100 border-b border-white/10"
                 >
                   {l.label}
                 </a>
@@ -100,13 +100,13 @@ export default function Navbar() {
                   key={l.href}
                   href={l.href}
                   onClick={() => setOpen(false)}
-                  className="py-3 text-base text-brown-700 border-b border-cream-200"
+                  className="py-3 text-base text-parchment-100 border-b border-white/10"
                 >
                   {l.label}
                 </Link>
               )
             )}
-            <div className="flex gap-6 pt-4 text-sm text-brown-500">
+            <div className="flex gap-6 pt-4 text-sm text-parchment-100/70">
               <Link href="/faq" onClick={() => setOpen(false)}>FAQ</Link>
               <Link href="/contact" onClick={() => setOpen(false)}>Contact</Link>
             </div>
@@ -114,7 +114,7 @@ export default function Navbar() {
               href={BOOK_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-5 bg-brown-700 text-white text-sm font-medium px-5 py-3 rounded-full text-center hover:bg-brown-800 transition-colors"
+              className="mt-5 bg-copper-400 text-ink text-sm font-semibold px-5 py-3 rounded-full text-center hover:bg-copper-300 transition-colors"
             >
               Book Now
             </a>

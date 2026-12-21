@@ -7,12 +7,12 @@ const BOOK_URL = "https://secure.gethealthie.com/users/sign_in";
 
 const faqs = [
   {
-    q: "What is naturopathic medicine?",
-    a: "Naturopathic medicine is a system of healthcare that combines modern scientific knowledge with traditional and natural healing methods. It treats the root cause of illness, not just symptoms, using approaches like clinical nutrition, botanical medicine, and lifestyle counseling.",
+    q: "What is integrated, whole-person wellness?",
+    a: "It is an approach to everyday well-being that looks at the whole person — body, mind, and spirit — rather than isolated symptoms. At EVOKE that means herbal traditions, nutrition and lifestyle habits, coaching, and community support. It is general wellness education and support, not medical care, and does not diagnose, treat, cure, or prevent disease.",
   },
   {
     q: "What can I expect at my first consultation?",
-    a: "Your first visit is a comprehensive intake where we get to know you fully — your health history, current concerns, lifestyle, stress levels, diet, and goals. From there, we craft a personalized protocol just for you.",
+    a: "Your first visit is a comprehensive intake where we get to know you fully — your health history, current concerns, lifestyle, stress levels, diet, and goals. From there, we build a personalized wellness plan around your goals and everyday habits.",
   },
   {
     q: "How do I book an appointment?",
@@ -29,11 +29,11 @@ const faqs = [
   // },
   {
     q: "Are your herbal products safe to use on my own?",
-    a: "Many products are suitable for general use, but we always recommend a consultation before starting any new protocol — especially if you're managing a health condition or taking medications. Our team is here to guide you.",
+    a: "Many products are suitable for general use, but we always recommend a consultation before starting any new product or routine — especially if you're managing a health condition or taking medications. Our team is here to guide you.",
   },
   {
     q: "Do you offer virtual appointments?",
-    a: "Yes. We offer both in-person and virtual consultations so you can access quality naturopathic care from wherever you are.",
+    a: "Yes. We offer both in-person and virtual consultations so you can access whole-person wellness support from wherever you are.",
   },
 ];
 

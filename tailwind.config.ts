@@ -45,6 +45,12 @@ const config: Config = {
           400: "#d1b388",
           500: "#bf9c6a",
         },
+        // Dark botanical premium — Evoke Industries theme (Dec 21, 2026)
+        ink: "#0c120e",
+        forest: { 950:"#0c120e", 900:"#101a13", 800:"#16241a", 700:"#1e3324", 600:"#2a4632" },
+        moss: { 300:"#a8bfa9", 400:"#7d9b84", 500:"#5c7a64" },
+        copper: { 300:"#ddb287", 400:"#c9975f", 500:"#b07c44" },
+        parchment: { 50:"#f7f1e3", 100:"#f0e6d2", 200:"#e2d3b8" },
         // Soft warm blush — light pastel accent
         blush: {
           50:  "#fdf5f0",

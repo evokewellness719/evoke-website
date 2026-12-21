@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export const metadata = {
   title: "Mental Health & Wellness | EVOKE Wellness",
-  description: "Integrative mental health support — therapeutic arts, neurographic art, and wellness coaching in Colorado Springs.",
+  description: "Mental wellness support — creative arts, neurographic art, and wellness coaching in Colorado Springs.",
 };
 
 const BOOK_URL = "https://secure.gethealthie.com/users/sign_in";
@@ -12,32 +12,32 @@ const team = [
     name: "Caitlin",
     credential: "QBHA",
     role: "Mental Health & Wellness Lead",
-    bio: "Caitlin leads our mental health and wellness practice with a compassionate, creative approach. As a Qualified Behavioral Health Associate, she specializes in therapeutic arts and neurographic art — using creativity as a powerful pathway to emotional healing and self-discovery.",
+    bio: "Caitlin leads our mental health and wellness practice with a compassionate, creative approach. As a Qualified Behavioral Health Associate, she specializes in creative arts and neurographic art — using creativity as a pathway to reflection and self-discovery.",
   },
   {
     name: "Joe",
     credential: "Founder · Wellness Coach",
     role: "Holistic Health Coaching",
-    bio: "Alongside naturopathic care, Joe brings a coaching lens to wellness — supporting clients in building the mindset, habits, and clarity needed to sustain lasting well-being. Coaching bridges the gap between insight and action.",
+    bio: "Alongside herbal wellness support, Joe brings a coaching lens to wellness — supporting clients in building the mindset, habits, and clarity needed to sustain lasting well-being. Coaching bridges the gap between insight and action.",
   },
 ];
 
 const services = [
   {
     title: "Neurographic art",
-    desc: "A therapeutic drawing method that works directly with the nervous system — transforming stress, fear, and emotional blocks into new neural pathways through guided mark-making.",
+    desc: "A guided drawing practice many people find calming and clarifying — using mark-making to explore stress and emotions and support self-discovery.",
   },
   {
-    title: "Therapeutic arts",
-    desc: "Creative modalities used as therapeutic tools — helping you access emotions, process experiences, and express what words sometimes can't reach.",
+    title: "Creative arts",
+    desc: "Creative practices that help you access emotions, process experiences, and express what words sometimes can't reach.",
   },
   {
     title: "Wellness coaching",
     desc: "One-on-one sessions focused on building clarity, resilience, and sustainable well-being across all areas of life.",
   },
   {
-    title: "Integrated care",
-    desc: "Seamless collaboration between mental health, naturopathic, and spiritual support — because your healing doesn't happen in silos.",
+    title: "Integrated support",
+    desc: "Seamless collaboration between mental wellness, herbal, and spiritual support — because your healing doesn't happen in silos.",
   },
 ];
 
@@ -49,7 +49,7 @@ export default function MentalHealth() {
           <p className="text-gold-600 text-xs font-medium tracking-[0.25em] uppercase mb-5">Services</p>
           <h1 className="font-serif text-5xl md:text-6xl text-brown-800 leading-tight mb-6">Mental Health &amp; Wellness</h1>
           <p className="text-brown-600 text-lg leading-relaxed max-w-xl mx-auto mb-10">
-            Compassionate, integrative support — blending behavioral health, therapeutic arts, and holistic coaching to meet you exactly where you are.
+            Compassionate, integrative support — blending behavioral-health support, creative arts, and holistic coaching to meet you exactly where you are.
           </p>
           <a
             href={BOOK_URL}
