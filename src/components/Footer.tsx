@@ -38,6 +38,9 @@ export default function Footer() {
           <p className="text-parchment-100/70 text-sm leading-relaxed max-w-xs">
             Integrated healing for your whole self — herbal apothecary, holistic wellness, and spiritual community in Colorado Springs. The beginning of Evoke Industries.
           </p>
+          <p className="text-parchment-100/50 text-xs leading-relaxed max-w-xs mt-4">
+            Individual Type 1 NPI 1346198488 · Organizational Type 2 NPI. Practitioner access to professional dispensaries and actual lab ordering where appropriate through licensed lab partners. Client intake and records through secure, HIPAA-compliant systems.
+          </p>
         </div>
 
         <div className="md:col-span-2">

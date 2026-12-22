@@ -22,6 +22,8 @@ const founderFacts = [
   "Pre-med Medical Studies student, Arizona State University",
   "Founder & director, Rooted in Integration (nonprofit)",
   "Ordained minister and published author",
+  "Individual Type 1 NPI 1346198488 · EVOKE organizational Type 2 NPI",
+  "Practitioner access to professional dispensaries and lab ordering",
 ];
 
 export default function About() {
@@ -72,6 +74,9 @@ export default function About() {
               </p>
               <p>
                 Trained in herbalism under Elizabeth Heck of Home Herb School and now studying Medical Studies on a pre-med track at Arizona State University, Joe bridges herbal tradition with a scientist&apos;s curiosity. He is also an ordained minister, an <a href="https://joeolivarez.com" target="_blank" rel="noopener noreferrer" className="font-medium text-forest-900 underline decoration-copper-400 decoration-2 underline-offset-4 hover:text-copper-500 transition-colors">author</a>, and the founder and director of Rooted in Integration, the nonprofit arm bringing community wellness to Colorado Springs. His books and author home live at <a href="https://joeolivarez.com" target="_blank" rel="noopener noreferrer" className="font-medium text-forest-900 underline decoration-copper-400 decoration-2 underline-offset-4 hover:text-copper-500 transition-colors">joeolivarez.com</a>.
+              </p>
+              <p>
+                EVOKE Wellness holds both an individual Type 1 NPI (Joe Olivarez, NPI 1346198488) and an organizational Type 2 NPI for the practice. That practitioner standing supports access to professional dispensaries and actual lab ordering where appropriate through practitioner platforms and licensed lab partners, with results reviewed in consultation for wellness education and planning. Client intake and records are handled through secure, HIPAA-compliant systems, including Healthie.
               </p>
               <p>
                 EVOKE is not the finish line. It is the foundation — the beginning of what will become <span className="font-medium text-forest-900">Evoke Industries</span>: apothecary, integrated healing, community, and whatever we build next, all under one vision.

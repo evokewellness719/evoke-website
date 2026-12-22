@@ -29,6 +29,8 @@ const faqs = [
   { q: "What happens in a full herbalist consultation in Colorado Springs?", a: "Before your appointment you complete secure intake forms through Healthie covering your lifestyle, sleep, stress, nutrition, daily routine, and wellness goals. Joe reviews your forms ahead of time, then you meet in person in Old Colorado City or virtually for an in-depth conversation and a personalized wellness plan rooted in herbal traditions, everyday habits, and current research." },
   { q: "Do I need to fill out forms before a consultation?", a: "Yes, for a full consultation. The intake forms are what make the session in-depth instead of surface-level, and they let Joe prepare before you meet. The free 15-minute intro call only needs the short request form on this page — please do not send detailed health history through it." },
   { q: "How much does a consultation cost?", a: "The 15-minute intro call is free. An in-depth initial consultation is $100, and follow-up consultations are $50. Products, herbs, or supplements are separate from consultation fees." },
+  { q: "Can you order labs?", a: "Yes — actual lab testing is available where appropriate through practitioner platforms and licensed lab partners, including Rupa Health. Joe can help you decide whether labs make sense for your wellness goals, arrange ordering through the appropriate platform, and review results with you in consultation for wellness education and planning. Lab availability varies by test and state, lab fees are separate from consultation fees, and results do not replace diagnosis or treatment from your physician or other qualified healthcare provider." },
+  { q: "What do your NPI numbers mean?", a: "EVOKE Wellness holds both an individual Type 1 NPI (Joe Olivarez, NPI 1346198488) and an organizational Type 2 NPI for the practice. That practitioner standing supports access to professional dispensaries and lab-ordering platforms. Client intake and records are handled through secure, HIPAA-compliant systems, including Healthie." },
   { q: "Is this medical care?", a: "No. EVOKE Wellness offers general wellness education and support as a complementary and alternative health care practice in Colorado. Services are not intended to diagnose, treat, cure, or prevent any disease and do not replace care from your physician or other qualified healthcare provider." },
 ];
 
@@ -99,6 +101,19 @@ export default function Consultation() {
             Already a client, or ready to book directly?{" "}
             <a href={BOOK_URL} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-gold-600">Sign in to Healthie</a>
             {" "}· Explore <Link href="/services" className="underline underline-offset-4 hover:text-gold-600">all EVOKE services</Link>
+          </p>
+        </div>
+      </section>
+
+      <section className="py-20 bg-ink">
+        <div className="max-w-4xl mx-auto px-6 text-center">
+          <p className="text-copper-300 text-xs font-semibold tracking-[0.3em] uppercase mb-5">Practitioner access · Labs · Secure records</p>
+          <h2 className="font-serif text-3xl md:text-4xl text-parchment-50 mb-6">Real labs. Professional access. <span className="italic text-copper-300">Your information protected.</span></h2>
+          <p className="text-parchment-100/75 leading-relaxed max-w-2xl mx-auto mb-5">
+            EVOKE Wellness holds both an <strong className="text-parchment-50">individual Type 1 NPI</strong> (Joe Olivarez, NPI 1346198488) and an <strong className="text-parchment-50">organizational Type 2 NPI</strong> for the practice. That standing gives us practitioner access to professional dispensaries and lab platforms — including <strong className="text-parchment-50">actual lab ordering</strong> where appropriate through practitioner platforms and licensed lab partners, with results reviewed together in consultation.
+          </p>
+          <p className="text-parchment-100/60 text-sm leading-relaxed max-w-2xl mx-auto">
+            Client intake and records are handled through secure, HIPAA-compliant systems, including Healthie. Lab availability varies by test and state, and lab fees are separate from consultation fees. Lab review at EVOKE is for wellness education and planning and does not replace diagnosis or treatment from your physician or other qualified healthcare provider.
           </p>
         </div>
       </section>

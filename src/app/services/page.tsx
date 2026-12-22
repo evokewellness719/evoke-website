@@ -10,7 +10,7 @@ const services: { eyebrow: string; title: string; desc: string; href: string; ct
   {
     eyebrow: "Holistic Wellness",
     title: "Consultations",
-    desc: "Start with a free 15-minute intro call, then an in-depth initial consultation ($100, follow-ups $50) with secure intake forms and a personalized wellness plan rooted in herbal traditions, everyday habits, and current research. In person in Old Colorado City or virtual.",
+    desc: "Start with a free 15-minute intro call, then an in-depth initial consultation ($100, follow-ups $50) with secure intake forms, actual lab ordering available where appropriate through practitioner platforms and licensed lab partners, and a personalized wellness plan rooted in herbal traditions, everyday habits, and current research. In person in Old Colorado City or virtual.",
     href: "/consultation",
     cta: "Free 15-min intro call",
   },
@@ -72,6 +72,19 @@ export default function Services() {
               </Link>
             );
           })}
+        </div>
+      </section>
+
+      <section className="py-20 bg-ink">
+        <div className="max-w-3xl mx-auto px-6 text-center">
+          <p className="text-copper-300 text-xs font-semibold tracking-[0.3em] uppercase mb-5">NPI · Labs · Secure systems</p>
+          <h2 className="font-serif text-3xl md:text-4xl text-parchment-50 mb-6">Professional access, <span className="italic text-copper-300">built in.</span></h2>
+          <p className="text-parchment-100/75 leading-relaxed mb-5">
+            EVOKE Wellness holds both an individual Type 1 NPI (Joe Olivarez, NPI 1346198488) and an organizational Type 2 NPI for the practice, with practitioner access to professional dispensaries and lab platforms. Actual lab ordering is available where appropriate through practitioner platforms and licensed lab partners, and results can be reviewed with you in consultation.
+          </p>
+          <p className="text-parchment-100/60 text-sm leading-relaxed">
+            Client intake and records are handled through secure, HIPAA-compliant systems, including Healthie. Lab availability varies by test and state; lab fees are separate. Lab review is for wellness education and planning and does not replace diagnosis or treatment from your physician or other qualified healthcare provider.
+          </p>
         </div>
       </section>
 
