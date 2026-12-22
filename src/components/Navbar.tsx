@@ -38,12 +38,13 @@ export default function Navbar() {
       <div className="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
         <Link href="/" aria-label="EVOKE Wellness home">
           <Image
-            src="/evoke-logo.webp"
+            src="/evoke-logo-nav.svg"
             alt="EVOKE Wellness logo"
-            width={64}
-            height={64}
-            className="object-contain [filter:brightness(2.7)_contrast(1.05)_drop-shadow(0_0_10px_rgba(201,151,95,0.35))]"
+            width={198}
+            height={60}
+            className="object-contain h-14 w-auto"
             priority
+            unoptimized
           />
         </Link>
 

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" width="800" height="700" role="img" aria-label="EVOKE Wellness logo (dark background version)">
+  <title>EVOKE Wellness logo (dark background version)</title>
+  <g transform="translate(200,10)"><path d="M 52 196 A 148 148 0 0 1 348 196" fill="none" stroke="#C08A4A" stroke-width="6.0" stroke-linecap="round"/>
+  <path d="M 200.0 208.0 Q 167.2 137.6 77.3 125.2 Q 122.4 203.9 200.0 208.0 Z" fill="#D4A05A"/>
+  <path d="M 200.0 208.0 L 77.3 125.2" fill="none" stroke="rgba(13,35,25,0.55)" stroke-width="3.0"/>
+  <path d="M 200.0 208.0 Q 215.1 122.8 145.3 49.2 Q 135.7 150.2 200.0 208.0 Z" fill="#F2E8D5"/>
+  <path d="M 200.0 208.0 L 145.3 49.2" fill="none" stroke="rgba(13,35,25,0.55)" stroke-width="3.0"/>
+  <path d="M 200.0 208.0 Q 264.3 150.2 254.7 49.2 Q 184.9 122.8 200.0 208.0 Z" fill="#96AF8C"/>
+  <path d="M 200.0 208.0 L 254.7 49.2" fill="none" stroke="rgba(13,35,25,0.55)" stroke-width="3.0"/>
+  <path d="M 200.0 208.0 Q 277.6 203.9 322.7 125.2 Q 232.8 137.6 200.0 208.0 Z" fill="#C08A4A"/>
+  <path d="M 200.0 208.0 L 322.7 125.2" fill="none" stroke="rgba(13,35,25,0.55)" stroke-width="3.0"/>
+  <line x1="200" y1="208" x2="200" y2="302" stroke="#D4A05A" stroke-width="7.0" stroke-linecap="round"/>
+  <line x1="72" y1="318" x2="328" y2="318" stroke="#C08A4A" stroke-width="5.0" stroke-linecap="round"/>
+  <line x1="108" y1="318" x2="108" y2="354" stroke="#C08A4A" stroke-width="7.0" stroke-linecap="round"/>
+  <line x1="169" y1="318" x2="169" y2="354" stroke="#C08A4A" stroke-width="7.0" stroke-linecap="round"/>
+  <line x1="231" y1="318" x2="231" y2="354" stroke="#C08A4A" stroke-width="7.0" stroke-linecap="round"/>
+  <line x1="292" y1="318" x2="292" y2="354" stroke="#C08A4A" stroke-width="7.0" stroke-linecap="round"/></g>
+  <text x="413.0" y="545" font-family="'Noto Serif Display', 'Playfair Display', Georgia, serif" font-size="104" font-weight="600" letter-spacing="26" fill="#F2E8D5" text-anchor="middle">EVOKE</text>
+  <line x1="215" y1="585" x2="585" y2="585" stroke="#C08A4A" stroke-width="3"/>
+  <text x="412.0" y="645" font-family="'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="400" letter-spacing="24" fill="#D4A05A" text-anchor="middle">WELLNESS</text>
+</svg>

@@ -4,6 +4,11 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
+  icons: {
+    icon: "/evoke-favicon.svg",
+    shortcut: "/evoke-favicon.svg",
+    apple: "/evoke-favicon.svg",
+  },
   title: "EVOKE Wellness | Integrated Healing & Herbal Apothecary in Colorado Springs, CO",
   description:
     "EVOKE Wellness is a growing, locally owned integrated-healing practice in Old Colorado City, Colorado Springs — herbal apothecary, handcrafted teas and botanical products, whole-person wellness support, and community through Rooted in Integration. Not affiliated with any addiction-treatment chain.",
@@ -33,6 +38,7 @@ export default function RootLayout({
     "alternateName": "EVOKE Wellness",
     "description": "EVOKE Wellness is a growing, locally owned integrated-healing practice in Old Colorado City, Colorado Springs — herbal apothecary, handcrafted teas and botanical products, whole-person wellness support, and community through Rooted in Integration. Not affiliated with any addiction-treatment chain.",
     "url": "https://evokewellness.net",
+    "logo": "https://evokewellness.net/evoke-logo-primary.svg",
     "email": "evokewellness719@gmail.com",
     "areaServed": "Colorado Springs",
     "telephone": "(719) 323-4691",

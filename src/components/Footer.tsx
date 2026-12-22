@@ -29,11 +29,12 @@ export default function Footer() {
       <div className="max-w-6xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-12 gap-12">
         <div className="md:col-span-5">
           <Image
-            src="/evoke-logo.webp"
+            src="/evoke-logo-primary.svg"
             alt="EVOKE Wellness logo"
-            width={112}
-            height={112}
-            className="object-contain mb-4 [filter:brightness(2.7)_contrast(1.05)_drop-shadow(0_0_14px_rgba(201,151,95,0.35))]"
+            width={180}
+            height={158}
+            className="object-contain mb-4 h-36 w-auto"
+            unoptimized
           />
           <p className="text-parchment-100/70 text-sm leading-relaxed max-w-xs">
             Integrated healing for your whole self — herbal apothecary, holistic wellness, and spiritual community in Colorado Springs. The beginning of Evoke Industries.
