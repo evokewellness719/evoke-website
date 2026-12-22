@@ -4,6 +4,7 @@ import Image from "next/image";
 const explore = [
   { href: "https://shopevoke.net/", label: "Shop", external: true },
   { href: "/services", label: "Services" },
+  { href: "/consultation", label: "Free Intro Consultation" },
   { href: "/mental-health", label: "Mental Health & Wellness" },
   { href: "/rooted", label: "Rooted in Integration" },
   { href: "/blog", label: "Blog" },

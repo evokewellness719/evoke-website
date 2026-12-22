@@ -6,16 +6,13 @@ export const metadata = {
     "Integrated-healing and holistic wellness services in Old Colorado City, Colorado Springs — wellness consultations, herbal apothecary and botanical products, whole-person support, and community. Not affiliated with any addiction-treatment chain.",
 };
 
-const BOOK_URL = "https://secure.gethealthie.com/users/sign_in";
-
 const services = [
   {
     eyebrow: "Holistic Wellness",
     title: "Consultations",
-    desc: "A thoughtful first conversation — your lifestyle, stress, diet, and goals — followed by a personalized wellness plan rooted in herbal traditions, everyday habits, and current research. In person or virtual.",
-    href: BOOK_URL,
-    external: true,
-    cta: "Book a consultation",
+    desc: "Start with a free 15-minute intro call, then an in-depth consultation with secure intake forms and a personalized wellness plan rooted in herbal traditions, everyday habits, and current research. In person in Old Colorado City or virtual.",
+    href: "/consultation",
+    cta: "Free 15-min intro call",
   },
   {
     eyebrow: "Mental Health",
@@ -90,17 +87,15 @@ export default function Services() {
         <div className="max-w-2xl mx-auto px-6 text-center">
           <h2 className="font-serif text-3xl md:text-4xl text-brown-800 mb-4">Not sure where to start?</h2>
           <p className="text-brown-600 leading-relaxed mb-8">
-            Book a consultation and we&apos;ll help you find the right path — or reach out with any question.
+            Start with a free 15-minute intro call and we&apos;ll help you find the right path — or reach out with any question.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <a
-              href={BOOK_URL}
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/consultation"
               className="bg-brown-700 text-white text-sm font-medium px-8 py-4 rounded-full hover:bg-brown-800 transition-colors"
             >
-              Book a Consultation
-            </a>
+              Free 15-Minute Intro Call
+            </Link>
             <Link
               href="/contact"
               className="border border-brown-300 text-brown-700 text-sm font-medium px-8 py-4 rounded-full hover:border-brown-500 transition-colors"

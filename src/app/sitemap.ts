@@ -9,6 +9,7 @@ export default function sitemap() {
     { url: base, lastModified: new Date(), priority: 1.0, changeFrequency: "weekly" },
     { url: `${base}/about`, lastModified: new Date(), priority: 0.8, changeFrequency: "monthly" },
     { url: `${base}/services`, lastModified: new Date(), priority: 0.9, changeFrequency: "weekly" },
+    { url: `${base}/consultation`, lastModified: new Date(), priority: 0.95, changeFrequency: "weekly" },
     { url: `${base}/mental-health`, lastModified: new Date(), priority: 0.8, changeFrequency: "monthly" },
     { url: `${base}/rooted`, lastModified: new Date(), priority: 0.8, changeFrequency: "monthly" },
     // HIDDEN Dec 21, 2026 per Joe: loyalty pages unlisted, not deleted. Uncomment to restore.

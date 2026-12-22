@@ -14,7 +14,7 @@ const pillars = [
 
 const empire = [
   { eyebrow: "01 · Apothecary", title: "The Modern Apothecary", desc: "Handcrafted teas, botanical products, and bulk herbs — made in small batches, rooted in herbal tradition.", href: "https://shopevoke.net/", external: true, cta: "Shop the apothecary" },
-  { eyebrow: "02 · Integrated Healing", title: "Whole-Person Wellness", desc: "Consultations, coaching, and creative arts that honor body, mind, and spirit together — never in silos.", href: "/services", external: false, cta: "Explore services" },
+  { eyebrow: "02 · Integrated Healing", title: "Whole-Person Wellness", desc: "Consultations, coaching, and creative arts that honor body, mind, and spirit together — never in silos.", href: "/consultation", external: false, cta: "Free intro consultation" },
   { eyebrow: "03 · Community", title: "Rooted in Integration", desc: "Our nonprofit home for community wellness, gathering, and giving back in Colorado Springs.", href: "/rooted", external: false, cta: "Meet the community" },
   { eyebrow: "04 · What\u2019s Coming", title: "Evoke Industries", desc: "This is only the beginning. EVOKE is growing into something larger — more locations, more offerings, one vision.", href: "/about", external: false, cta: "Read the story" },
 ];
