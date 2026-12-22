@@ -8,6 +8,7 @@ const explore = [
   { href: "/rooted", label: "Rooted in Integration" },
   { href: "/blog", label: "Blog" },
   { href: "/about", label: "About" },
+  { href: "https://joeolivarez.com", label: "Joe Olivarez — Author", external: true },
 ];
 
 const community = [
