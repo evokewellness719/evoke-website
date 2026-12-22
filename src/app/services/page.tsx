@@ -6,11 +6,11 @@ export const metadata = {
     "Integrated-healing and holistic wellness services in Old Colorado City, Colorado Springs — wellness consultations, herbal apothecary and botanical products, whole-person support, and community. Not affiliated with any addiction-treatment chain.",
 };
 
-const services = [
+const services: { eyebrow: string; title: string; desc: string; href: string; cta: string; external?: boolean }[] = [
   {
     eyebrow: "Holistic Wellness",
     title: "Consultations",
-    desc: "Start with a free 15-minute intro call, then an in-depth consultation with secure intake forms and a personalized wellness plan rooted in herbal traditions, everyday habits, and current research. In person in Old Colorado City or virtual.",
+    desc: "Start with a free 15-minute intro call, then an in-depth initial consultation ($100, follow-ups $50) with secure intake forms and a personalized wellness plan rooted in herbal traditions, everyday habits, and current research. In person in Old Colorado City or virtual.",
     href: "/consultation",
     cta: "Free 15-min intro call",
   },
