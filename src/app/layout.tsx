@@ -34,12 +34,24 @@ export default function RootLayout({
   const structuredData = {
     "@context": "https://schema.org",
     "@type": ["LocalBusiness", "HealthAndBeautyBusiness"],
+    "@id": "https://evokewellness.net/#business",
     "name": "EVOKE Wellness — The Modern Apothecary",
-    "alternateName": "EVOKE Wellness",
+    "alternateName": ["EVOKE Wellness", "The Modern Apothecary"],
     "description": "EVOKE Wellness is a growing, locally owned integrated-healing practice in Old Colorado City, Colorado Springs — herbal apothecary, handcrafted teas and botanical products, whole-person wellness support, and community through Rooted in Integration. Not affiliated with any addiction-treatment chain.",
     "url": "https://evokewellness.net",
     "logo": "https://evokewellness.net/evoke-logo-primary.svg",
     "email": "evokewellness719@gmail.com",
+    "founder": {
+      "@type": "Person",
+      "@id": "https://evokewellness.net/#joe-olivarez",
+      "name": "Joe Olivarez",
+      "jobTitle": "Herbalist and founder",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "NPI Type 1",
+        "value": "1346198488"
+      }
+    },
     "areaServed": "Colorado Springs",
     "telephone": "(719) 323-4691",
     "address": {

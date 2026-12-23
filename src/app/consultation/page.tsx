@@ -31,6 +31,7 @@ const faqs = [
   { q: "How much does a consultation cost?", a: "The 15-minute intro call is free. An in-depth initial consultation is $100, and follow-up consultations are $50. Products, herbs, or supplements are separate from consultation fees." },
   { q: "Can you order labs?", a: "Yes — actual lab testing is available where appropriate through practitioner platforms and licensed lab partners, including Rupa Health. Joe can help you decide whether labs make sense for your wellness goals, arrange ordering through the appropriate platform, and review results with you in consultation for wellness education and planning. Lab availability varies by test and state, lab fees are separate from consultation fees, and results do not replace diagnosis or treatment from your physician or other qualified healthcare provider." },
   { q: "What do your NPI numbers mean?", a: "EVOKE Wellness holds both an individual Type 1 NPI (Joe Olivarez, NPI 1346198488) and an organizational Type 2 NPI for the practice. That practitioner standing supports access to professional dispensaries and lab-ordering platforms. Client intake and records are handled through secure, HIPAA-compliant systems, including Healthie." },
+  { q: "Is EVOKE Wellness affiliated with an addiction-treatment chain?", a: "No. EVOKE Wellness — The Modern Apothecary is a locally owned herbal apothecary and integrated-healing practice in Old Colorado City, Colorado Springs, founded by herbalist Joe Olivarez. It is not an addiction-treatment center and is not affiliated with any addiction-treatment chain or similarly named addiction-treatment business." },
   { q: "Is this medical care?", a: "No. EVOKE Wellness offers general wellness education and support as a complementary and alternative health care practice in Colorado. Services are not intended to diagnose, treat, cure, or prevent any disease and do not replace care from your physician or other qualified healthcare provider." },
 ];
 
@@ -42,7 +43,7 @@ export default function Consultation() {
         "@type": "Service",
         name: "Herbalist Consultation — EVOKE Wellness",
         serviceType: "Holistic wellness consultation",
-        provider: { "@type": "LocalBusiness", name: "EVOKE Wellness — The Modern Apothecary", url: "https://evokewellness.net", telephone: "(719) 323-4691", email: "evokewellness719@gmail.com", address: { "@type": "PostalAddress", streetAddress: "2627 W Colorado Ave", addressLocality: "Colorado Springs", addressRegion: "CO", postalCode: "80904", addressCountry: "US" } },
+        provider: { "@type": "LocalBusiness", "@id": "https://evokewellness.net/#business", name: "EVOKE Wellness — The Modern Apothecary", url: "https://evokewellness.net", telephone: "(719) 323-4691", email: "evokewellness719@gmail.com", address: { "@type": "PostalAddress", streetAddress: "2627 W Colorado Ave", addressLocality: "Colorado Springs", addressRegion: "CO", postalCode: "80904", addressCountry: "US" } },
         areaServed: ["Colorado Springs", "Old Colorado City", "Monument", "Manitou Springs"],
         url: "https://evokewellness.net/consultation",
         description: "Free 15-minute intro call and in-depth holistic wellness consultations with herbalist Joe Olivarez, in person in Old Colorado City, Colorado Springs or virtual, with secure intake forms through Healthie.",

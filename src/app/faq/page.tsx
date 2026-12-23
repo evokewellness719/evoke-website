@@ -32,6 +32,18 @@ const faqs = [
     a: "Many products are suitable for general use, but we always recommend a consultation before starting any new product or routine — especially if you're managing a health condition or taking medications. Our team is here to guide you.",
   },
   {
+    q: "How much does a consultation cost?",
+    a: "The 15-minute intro call is free, with no obligation. An in-depth initial consultation is $100, and follow-up consultations are $50. Products, herbs, supplements, and lab fees are separate from consultation fees. Request a free intro call at evokewellness.net/consultation.",
+  },
+  {
+    q: "Is EVOKE Wellness affiliated with an addiction-treatment chain?",
+    a: "No. EVOKE Wellness — The Modern Apothecary is a locally owned herbal apothecary and integrated-healing practice in Old Colorado City, Colorado Springs, founded by herbalist Joe Olivarez. It is not an addiction-treatment center and is not affiliated with any addiction-treatment chain or similarly named addiction-treatment business.",
+  },
+  {
+    q: "Can you order labs, and what is your NPI?",
+    a: "Yes — actual lab testing is available where appropriate through practitioner platforms and licensed lab partners, including Rupa Health. Joe Olivarez holds an individual Type 1 NPI (1346198488), and the practice holds an organizational Type 2 NPI. Lab availability varies by test and state, lab fees are separate, and lab review is for wellness education and planning and does not replace diagnosis or treatment from your physician or other qualified healthcare provider.",
+  },
+  {
     q: "Do you offer virtual appointments?",
     a: "Yes. We offer both in-person and virtual consultations so you can access whole-person wellness support from wherever you are.",
   },
@@ -55,8 +67,24 @@ function FAQ({ q, a }: { q: string; a: string }) {
 }
 
 export default function FAQPage() {
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://evokewellness.net/faq#faq",
+    "url": "https://evokewellness.net/faq",
+    "about": { "@id": "https://evokewellness.net/#business" },
+    "mainEntity": faqs.map((f) => ({
+      "@type": "Question",
+      "name": f.q,
+      "acceptedAnswer": { "@type": "Answer", "text": f.a },
+    })),
+  };
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+      />
       <section className="pt-40 pb-16 bg-cream-50">
         <div className="max-w-3xl mx-auto px-6 text-center">
           <p className="text-gold-600 text-xs font-medium tracking-[0.25em] uppercase mb-5">FAQ</p>
