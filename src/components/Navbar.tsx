@@ -12,6 +12,7 @@ const links = [
   // { href: "/loyalty", label: "Loyalty Link" },
   { href: "/events", label: "Events" },
   { href: "/blog", label: "Blog" },
+  { href: "/little-fox", label: "Little Fox" },
   { href: "/about", label: "About" },
 ];
 

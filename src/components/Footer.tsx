@@ -8,6 +8,7 @@ const explore = [
   { href: "/mental-health", label: "Mental Health & Wellness" },
   { href: "/rooted", label: "Rooted in Integration" },
   { href: "/blog", label: "Blog" },
+  { href: "/little-fox", label: "Little Fox's Journey — Book" },
   { href: "/about", label: "About" },
   { href: "https://joeolivarez.com", label: "Joe Olivarez — Author", external: true },
 ];

@@ -15,6 +15,7 @@ export default function sitemap() {
     // HIDDEN Dec 21, 2026 per Joe: loyalty pages unlisted, not deleted. Uncomment to restore.
     // { url: `${base}/loyalty`, lastModified: new Date(), priority: 0.8, changeFrequency: "monthly" },
     // { url: `${base}/loyalty/partner`, lastModified: new Date(), priority: 0.7, changeFrequency: "monthly" },
+    { url: `${base}/little-fox`, lastModified: new Date(), priority: 0.9, changeFrequency: "weekly" },
     { url: `${base}/blog`, lastModified: new Date(), priority: 0.9, changeFrequency: "weekly" },
     { url: `${base}/events`, lastModified: new Date(), priority: 0.8, changeFrequency: "monthly" },
     { url: `${base}/contact`, lastModified: new Date(), priority: 0.7, changeFrequency: "monthly" },

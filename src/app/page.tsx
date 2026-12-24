@@ -128,6 +128,23 @@ export default function Home() {
         </div>
       </section>
 
+            {/* Little Fox book teaser */}
+      <section className="py-24 bg-ink overflow-hidden">
+        <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+          <figure className="md:col-span-4">
+            <Link href="/little-fox" aria-label="Little Fox's Journey: A Shamanic Tale — coming January 20, 2027" className="block relative aspect-square max-w-xs mx-auto md:mx-0 rounded-2xl overflow-hidden ring-1 ring-copper-400/40 shadow-[0_32px_70px_-28px_rgba(0,0,0,0.85)]">
+              <Image src="/little-fox/cover" alt="Cover of Little Fox's Journey: A Shamanic Tale — Fox and Grandma walking hand in hand through a pine forest beside a river, with an owl watching from a branch." fill unoptimized className="object-cover" sizes="(min-width: 768px) 30vw, 80vw" />
+            </Link>
+          </figure>
+          <div className="md:col-span-8 text-center md:text-left">
+            <p className="text-copper-300 text-xs font-semibold tracking-[0.3em] uppercase mb-4">New from EVOKE Wellness · Coming January 20, 2027</p>
+            <h2 className="font-serif text-4xl md:text-6xl text-parchment-50 leading-tight mb-5">Little Fox&apos;s <span className="italic text-copper-300">Journey</span></h2>
+            <p className="text-parchment-100/70 text-lg leading-relaxed max-w-2xl mx-auto md:mx-0 mb-8">Fox is not really a fox — he&apos;s a curious little boy, nicknamed by Grandma because he notices everything. A gentle picture book for ages 4–8 about listening, gratitude, rest, kindness, and remembering you never walk alone.</p>
+            <Link href="/little-fox" className="inline-block bg-copper-400 text-ink text-sm font-semibold px-9 py-4 rounded-full hover:bg-copper-300 transition-colors">Meet Little Fox →</Link>
+          </div>
+        </div>
+      </section>
+
       {/* This month */}
       {upcoming.length > 0 && (
         <section className="py-28 bg-parchment-50">
