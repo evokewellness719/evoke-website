@@ -145,6 +145,24 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Podcast */}
+      <section id="podcast" className="py-24 bg-forest-900 overflow-hidden">
+        <div className="max-w-6xl mx-auto px-6">
+          <p className="text-copper-300 text-xs font-semibold tracking-[0.3em] uppercase mb-4">Listen · New episodes Mondays and Thursdays</p>
+          <h2 className="font-serif text-4xl md:text-6xl text-parchment-50 leading-tight mb-5">The EVOKE <span className="italic text-copper-300">Podcast</span></h2>
+          <p className="text-parchment-100/70 text-lg leading-relaxed max-w-2xl mb-4">
+            Coming back to your body — herbs, rituals, grief, healing, and the honest work of becoming who you actually are. No toxic positivity. No pretending. Just real talk and real tools.
+          </p>
+          <p className="text-parchment-100/70 leading-relaxed max-w-2xl mb-10">
+            Start with <span className="text-parchment-50">Why I Built Evoke</span>, <span className="text-parchment-50">The Five Pillars, Explained</span>, and <span className="text-parchment-50">Grief Lives in the Body</span>.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-3">
+            <a href="https://open.spotify.com/show/6CRiume31QXzc6flwmwlEQ" target="_blank" rel="noopener noreferrer" className="text-center bg-copper-400 text-ink text-sm font-semibold px-9 py-4 rounded-full hover:bg-copper-300 transition-colors">Listen on Spotify</a>
+            <a href="https://podcasts.apple.com/us/podcast/evoke-wellness/id1821544354" target="_blank" rel="noopener noreferrer" className="text-center border border-parchment-100/30 text-parchment-50 text-sm font-medium px-9 py-4 rounded-full hover:border-copper-300 hover:text-copper-300 transition-colors">Listen on Apple Podcasts</a>
+          </div>
+        </div>
+      </section>
+
       {/* This month */}
       {upcoming.length > 0 && (
         <section className="py-28 bg-parchment-50">
