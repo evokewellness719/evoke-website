@@ -3,9 +3,10 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { useCart } from "./CartProvider";
 
-const links = [
-  { href: "https://shopevoke.net/", label: "Shop", external: true },
+const links: { href: string; label: string; external?: boolean }[] = [
+  { href: "/shop", label: "Shop" },
   { href: "/services", label: "Services" },
   { href: "/consultation", label: "Consultation" },
   // HIDDEN Dec 21, 2026 per Joe: Local Loyalty Link references hidden, not deleted. Uncomment to restore.
@@ -20,6 +21,7 @@ const links = [
 const BOOK_URL = "https://secure.gethealthie.com/users/sign_in";
 
 export default function Navbar() {
+  const { count } = useCart();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
 
@@ -62,6 +64,9 @@ export default function Navbar() {
               </Link>
             )
           )}
+          <Link href="/cart" className={linkClass} aria-label={`Cart, ${count} items`}>
+            Cart{count > 0 ? ` (${count})` : ""}
+          </Link>
           <a
             href={BOOK_URL}
             target="_blank"
@@ -113,6 +118,7 @@ export default function Navbar() {
             <div className="flex gap-6 pt-4 text-sm text-parchment-100/70">
               <Link href="/faq" onClick={() => setOpen(false)}>FAQ</Link>
               <Link href="/contact" onClick={() => setOpen(false)}>Contact</Link>
+              <Link href="/cart" onClick={() => setOpen(false)}>Cart{count > 0 ? ` (${count})` : ""}</Link>
             </div>
             <a
               href={BOOK_URL}
