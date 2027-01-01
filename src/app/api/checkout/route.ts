@@ -68,8 +68,9 @@ export async function POST(req: NextRequest) {
     // USPS Priority Mail exact commercial rate by weight/zone from the ZIP
     // entered on the cart page (Joe approved Dec 31, 2026: herbs 1 lb packed,
     // salts 3-5 lb). Customer pays; free over $75; no processing fee; local
-    // pickup free. Missing/invalid ZIP falls back to $14.95 flat. Optional
-    // cap via SHIPPING_CAP_CENTS. Server recomputes; browser amount ignored.
+    // pickup free. Missing/invalid ZIP falls back to $14.95 flat. Rate is
+    // capped at $19.95 by default (SHIPPING_CAP_CENTS overrides; 0/off/none
+    // disables). Server recomputes; browser amount ignored.
     const estimate = estimateShipping({
       zip: typeof body.zip === "string" ? body.zip : null,
       totalWeightLb,

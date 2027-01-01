@@ -77,7 +77,7 @@ export default function CartPage() {
               <legend className="font-semibold mb-2">How would you like to get your order?</legend>
               <label className="flex gap-3 bg-forest-900 border border-white/10 rounded-2xl p-4 cursor-pointer">
                 <input type="radio" name="fulfillment" checked={fulfillment === "shipping"} onChange={() => setFulfillment("shipping")} />
-                <span><strong>Ship to me — USPS Priority Mail</strong><span className="block text-sm text-parchment-100/65">Calculated by weight, free on orders over $75. Enter your ZIP for the exact rate.</span></span>
+                <span><strong>Ship to me — USPS Priority Mail</strong><span className="block text-sm text-parchment-100/65">Calculated by weight, capped at $19.95, free on orders over $75. Enter your ZIP for the exact rate.</span></span>
               </label>
               <label className="flex gap-3 bg-forest-900 border border-white/10 rounded-2xl p-4 cursor-pointer">
                 <input type="radio" name="fulfillment" checked={fulfillment === "pickup"} onChange={() => setFulfillment("pickup")} />
@@ -97,7 +97,7 @@ export default function CartPage() {
                       ? "Free USPS Priority Mail shipping on this order."
                       : estimate.basis === "fallback-flat"
                         ? `Enter a valid ZIP for your exact Priority Mail rate — otherwise shipping is ${money(estimate.cents)} flat.`
-                        : `USPS Priority Mail: ${money(estimate.cents)} (${estimate.billedWeightLb} lb, Zone ${estimate.zone}).`}
+                        : `USPS Priority Mail: ${money(estimate.cents)} (${estimate.billedWeightLb} lb, Zone ${estimate.zone}${estimate.basis === "priority-capped" ? ", capped at $19.95" : ""}).`}
                   </p>
                 )}
               </div>

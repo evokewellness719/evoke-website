@@ -3,11 +3,13 @@
 // Rates: USPS Notice 123, effective Oct 4, 2026 (temporary holiday prices
 // through Jan 17, 2027), Priority Mail Commercial table, verified Dec 31,
 // 2026. UPDATE THIS TABLE when USPS prices change (next: Jan 17, 2027).
-// Customer pays shipping; free over $75; free local pickup; no processing fee.
+// Customer pays shipping; capped at $19.95 by default (Joe, Dec 31, 2026);
+// free over $75; free local pickup; no processing fee.
 
 export const ORIGIN = { zip: "80910", lat: 38.83, lon: -104.82 };
 export const PADDED_FLAT_RATE_CENTS = 1284; // Padded Flat Rate Envelope, commercial
 export const FALLBACK_CENTS = 1495; // used only when ZIP is missing/invalid
+export const DEFAULT_CAP_CENTS = 1995; // $19.95 cap, Joe Dec 31, 2026
 
 // Cents by billed weight (lb, rounded up) x zone 1-8.
 const RATES: number[][] = [
@@ -93,7 +95,7 @@ export type ShippingEstimate = {
   cents: number;
   zone: number | null;
   billedWeightLb: number;
-  basis: "free-over-threshold" | "priority-by-weight" | "padded-flat-rate" | "fallback-flat";
+  basis: "free-over-threshold" | "priority-by-weight" | "priority-capped" | "padded-flat-rate" | "fallback-flat";
 };
 
 export function estimateShipping(opts: {
@@ -131,8 +133,19 @@ export function estimateShipping(opts: {
     basis = "padded-flat-rate";
   }
 
-  const cap = Number(process.env.SHIPPING_CAP_CENTS || 0);
-  if (cap > 0 && cents > cap) cents = cap;
+  // Cap defaults to $19.95. SHIPPING_CAP_CENTS overrides it; set it to
+  // 0, "off", or "none" to disable the cap (straight exact rate).
+  const capEnv = process.env.SHIPPING_CAP_CENTS?.trim().toLowerCase();
+  const cap =
+    capEnv === undefined || capEnv === ""
+      ? DEFAULT_CAP_CENTS
+      : capEnv === "0" || capEnv === "off" || capEnv === "none"
+        ? 0
+        : Number(capEnv);
+  if (Number.isFinite(cap) && cap > 0 && cents > cap) {
+    cents = cap;
+    basis = "priority-capped";
+  }
 
   return { cents, zone, billedWeightLb, basis };
 }

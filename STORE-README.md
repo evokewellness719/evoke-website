@@ -18,12 +18,15 @@ before canceling Shopify.
 - `STRIPE_TAX_ENABLED=true` — only after Stripe Tax is set up in the Stripe
   Dashboard (origin address + Colorado registration). Off by default.
 - `FREE_SHIPPING_THRESHOLD_CENTS` — free shipping over this subtotal (default 7500 = $75). Local Colorado Springs pickup is free.
-- `SHIPPING_CAP_CENTS` — optional cap on the calculated Priority rate (unset = straight exact rate, no cap). Joe can set e.g. 1995 later.
+- `SHIPPING_CAP_CENTS` — cap on the calculated Priority rate. Default 1995
+  ($19.95, Joe Dec 31, 2026) when unset. Set a different cent amount to
+  change it, or `0` / `off` / `none` to disable the cap (straight exact rate).
 - `SHIPPING_FALLBACK_CENTS` — flat rate when the customer ZIP is missing/invalid (default 1495 = $14.95).
 
 ## Before go-live
 1. Shipping confirmed Dec 31, 2026: USPS Priority Mail exact commercial
-   (online-label) rate by weight/zone, customer pays, free over $75, no
+   (online-label) rate by weight/zone, customer pays, capped at $19.95
+   (Joe, Dec 31, 2026; Joe covers any label cost above the cap), free over $75, no
    processing fee, free local pickup. Cart page asks for ZIP and shows the
    exact rate (`/api/shipping-estimate`); checkout recomputes server-side.
    Missing/invalid ZIP falls back to $14.95 flat. Light orders (<=2 lb of
