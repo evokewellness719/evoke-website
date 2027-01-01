@@ -60,7 +60,7 @@ export default function CartPage() {
               <legend className="font-semibold mb-2">How would you like to get your order?</legend>
               <label className="flex gap-3 bg-forest-900 border border-white/10 rounded-2xl p-4 cursor-pointer">
                 <input type="radio" name="fulfillment" checked={fulfillment === "shipping"} onChange={() => setFulfillment("shipping")} />
-                <span><strong>Ship to me</strong><span className="block text-sm text-parchment-100/65">Shipping calculated at checkout.</span></span>
+                <span><strong>Ship to me — USPS Priority Mail</strong><span className="block text-sm text-parchment-100/65">$14.95 flat, free on orders over $75.</span></span>
               </label>
               <label className="flex gap-3 bg-forest-900 border border-white/10 rounded-2xl p-4 cursor-pointer">
                 <input type="radio" name="fulfillment" checked={fulfillment === "pickup"} onChange={() => setFulfillment("pickup")} />

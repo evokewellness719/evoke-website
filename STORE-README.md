@@ -17,11 +17,11 @@ before canceling Shopify.
 ## Optional
 - `STRIPE_TAX_ENABLED=true` — only after Stripe Tax is set up in the Stripe
   Dashboard (origin address + Colorado registration). Off by default.
-- `SHIPPING_STANDARD_CENTS` — flat shipping rate in cents (placeholder default 795 = $7.95)
-- `FREE_SHIPPING_THRESHOLD_CENTS` — free shipping over this subtotal (placeholder default 7500 = $75)
+- `SHIPPING_STANDARD_CENTS` — flat USPS Priority Mail rate in cents (default 1495 = $14.95, Joe approved Dec 31, 2026; customer pays, no processing fee)
+- `FREE_SHIPPING_THRESHOLD_CENTS` — free shipping over this subtotal (default 7500 = $75). Local Colorado Springs pickup is free.
 
 ## Before go-live
-1. Confirm shipping rate / free-shipping threshold.
+1. Shipping confirmed Dec 31, 2026: USPS Priority Mail $14.95 flat, free over $75, no processing fee, free local pickup.
 2. Decide sales tax: enable Stripe Tax or confirm existing filing covers it.
 3. Test a full checkout in Stripe test mode, then one small live order.
 4. Order notifications: Stripe emails receipts; fulfillment currently relies on

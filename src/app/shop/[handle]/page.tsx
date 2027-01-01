@@ -46,7 +46,7 @@ export default async function ProductPage({ params }: { params: Promise<{ handle
             </div>
             <div className="mt-8 bg-forest-900 border border-white/10 rounded-2xl p-5 text-sm space-y-2">
               <p><strong className="text-parchment-100">Local pickup:</strong> Colorado Springs — we will email you when your order is ready.</p>
-              <p><strong className="text-parchment-100">Shipping:</strong> calculated at checkout.</p>
+              <p><strong className="text-parchment-100">Shipping:</strong> USPS Priority Mail, $14.95 flat, free on orders over $75. Local pickup in Colorado Springs is free.</p>
               <p className="text-parchment-100/60">Not intended to diagnose, treat, cure or prevent any disease.</p>
             </div>
           </div>

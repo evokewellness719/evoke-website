@@ -60,9 +60,10 @@ export async function POST(req: NextRequest) {
   }
 
   if (fulfillment === "shipping") {
-    // PLACEHOLDER RATES — Joe to confirm before go-live (see report).
+    // USPS Priority Mail, customer pays: $14.95 flat, free over $75
+    // (Joe approved Dec 31, 2026). No processing fee. Local pickup is free.
     // Override in Vercel env: SHIPPING_STANDARD_CENTS, FREE_SHIPPING_THRESHOLD_CENTS.
-    const flat = Number(process.env.SHIPPING_STANDARD_CENTS || 795);
+    const flat = Number(process.env.SHIPPING_STANDARD_CENTS || 1495);
     const freeOver = Number(process.env.FREE_SHIPPING_THRESHOLD_CENTS || 7500);
     const shippingCents = subtotal >= freeOver ? 0 : flat;
     params["shipping_address_collection[allowed_countries][0]"] = "US";
@@ -70,7 +71,7 @@ export async function POST(req: NextRequest) {
     params["shipping_options[0][shipping_rate_data][fixed_amount][amount]"] = String(shippingCents);
     params["shipping_options[0][shipping_rate_data][fixed_amount][currency]"] = "usd";
     params["shipping_options[0][shipping_rate_data][display_name]"] =
-      shippingCents === 0 ? "Free shipping" : "Standard shipping";
+      shippingCents === 0 ? "Free USPS Priority Mail shipping" : "USPS Priority Mail";
     if (process.env.STRIPE_TAX_ENABLED === "true")
       params["shipping_options[0][shipping_rate_data][tax_behavior]"] = "exclusive";
   }
