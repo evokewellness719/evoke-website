@@ -26,7 +26,8 @@
     "inventory": 1,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10385182523711",
@@ -55,7 +56,8 @@
     "inventory": 0,
     "available": false
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10385222730047",
@@ -81,7 +83,8 @@
     "inventory": 1,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 4
  },
  {
   "id": "gid://shopify/Product/10391738974527",
@@ -113,7 +116,8 @@
     "inventory": 4,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10405360861503",
@@ -147,7 +151,8 @@
     "inventory": 19,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10390045425983",
@@ -181,7 +186,8 @@
     "inventory": 0,
     "available": false
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10385223352639",
@@ -206,7 +212,8 @@
     "inventory": 0,
     "available": false
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10385224007999",
@@ -234,7 +241,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10385229218111",
@@ -262,7 +270,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10385230987583",
@@ -290,7 +299,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10390047621439",
@@ -325,7 +335,8 @@
     "inventory": 8,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10385234035007",
@@ -356,7 +367,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10390047883583",
@@ -390,7 +402,8 @@
     "inventory": 8,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10403138240831",
@@ -425,7 +438,8 @@
     "inventory": 4,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 2
  },
  {
   "id": "gid://shopify/Product/10618788315455",
@@ -452,7 +466,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388358988095",
@@ -484,7 +499,8 @@
     "inventory": 4,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10405376098623",
@@ -518,7 +534,8 @@
     "inventory": 19,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388266844479",
@@ -546,7 +563,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10391659774271",
@@ -578,7 +596,8 @@
     "inventory": 7,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388274839871",
@@ -609,7 +628,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388310163775",
@@ -650,7 +670,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388318323007",
@@ -682,7 +703,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388325597503",
@@ -714,7 +736,8 @@
     "inventory": 0,
     "available": false
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388334084415",
@@ -739,7 +762,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 4
  },
  {
   "id": "gid://shopify/Product/10388339818815",
@@ -771,7 +795,8 @@
     "inventory": 0,
     "available": false
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10405392744767",
@@ -805,7 +830,8 @@
     "inventory": 10,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10391742775615",
@@ -837,7 +863,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388352991551",
@@ -869,7 +896,8 @@
     "inventory": 0,
     "available": false
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10391741792575",
@@ -902,7 +930,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10618793886015",
@@ -929,7 +958,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388356694335",
@@ -961,7 +991,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388363542847",
@@ -993,7 +1024,8 @@
     "inventory": 4,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10391658889535",
@@ -1026,7 +1058,8 @@
     "inventory": 7,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10390039134527",
@@ -1096,7 +1129,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 2
  },
  {
   "id": "gid://shopify/Product/10391659381055",
@@ -1128,7 +1162,8 @@
     "inventory": 8,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388368851263",
@@ -1160,7 +1195,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388373897535",
@@ -1192,7 +1228,8 @@
     "inventory": 0,
     "available": false
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388376322367",
@@ -1224,7 +1261,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388381532479",
@@ -1256,7 +1294,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 4
  },
  {
   "id": "gid://shopify/Product/10388474134847",
@@ -1288,7 +1327,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388477641023",
@@ -1320,7 +1360,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388479869247",
@@ -1352,7 +1393,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388481933631",
@@ -1384,7 +1426,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388483998015",
@@ -1417,7 +1460,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388486324543",
@@ -1449,7 +1493,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10391743693119",
@@ -1474,7 +1519,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388488519999",
@@ -1506,7 +1552,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388493959487",
@@ -1536,7 +1583,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388497662271",
@@ -1568,7 +1616,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388501528895",
@@ -1600,7 +1649,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10391743856959",
@@ -1633,7 +1683,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10391657972031",
@@ -1665,7 +1716,8 @@
     "inventory": 7,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388503920959",
@@ -1697,7 +1749,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10403161243967",
@@ -1733,7 +1786,8 @@
     "inventory": 0,
     "available": false
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388506575167",
@@ -1758,7 +1812,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10390048440639",
@@ -1792,7 +1847,8 @@
     "inventory": 10,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388508803391",
@@ -1824,7 +1880,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388510998847",
@@ -1856,7 +1913,8 @@
     "inventory": 5,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388515422527",
@@ -1888,7 +1946,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388517552447",
@@ -1920,7 +1979,8 @@
     "inventory": 8,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388520534335",
@@ -1952,7 +2012,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10390045819199",
@@ -1975,7 +2036,8 @@
     "inventory": 10,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10389964751167",
@@ -2007,7 +2069,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10389968486719",
@@ -2039,7 +2102,8 @@
     "inventory": 4,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10405433508159",
@@ -2073,7 +2137,8 @@
     "inventory": 10,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10389970714943",
@@ -2105,7 +2170,8 @@
     "inventory": 4,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10389973238079",
@@ -2137,7 +2203,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10618794082623",
@@ -2166,7 +2233,8 @@
     "inventory": 5,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10405449138495",
@@ -2200,7 +2268,8 @@
     "inventory": 19,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10389975367999",
@@ -2232,7 +2301,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10390048801087",
@@ -2264,7 +2334,8 @@
     "inventory": 7,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10389976940863",
@@ -2289,7 +2360,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10403162456383",
@@ -2323,7 +2395,8 @@
     "inventory": 5,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10389979103551",
@@ -2355,7 +2428,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10618794213695",
@@ -2388,7 +2462,8 @@
     "inventory": 4,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10390049325375",
@@ -2422,7 +2497,8 @@
     "inventory": 10,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10404356686143",
@@ -2489,7 +2565,8 @@
     "inventory": 10,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 3
  },
  {
   "id": "gid://shopify/Product/10389981233471",
@@ -2521,7 +2598,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10389983494463",
@@ -2553,7 +2631,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 4
  },
  {
   "id": "gid://shopify/Product/10391739597119",
@@ -2579,7 +2658,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10389985591615",
@@ -2611,7 +2691,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10389987262783",
@@ -2643,7 +2724,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10389989196095",
@@ -2675,7 +2757,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10389991227711",
@@ -2707,7 +2790,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10389993226559",
@@ -2739,7 +2823,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10391743267135",
@@ -2771,7 +2856,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10389994963263",
@@ -2803,7 +2889,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10390050242879",
@@ -2837,7 +2924,8 @@
     "inventory": 10,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10391740973375",
@@ -2862,7 +2950,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10389996667199",
@@ -2887,7 +2976,8 @@
     "inventory": 1,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10405448286527",
@@ -2912,7 +3002,8 @@
     "inventory": 20,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10390052634943",
@@ -2947,7 +3038,8 @@
     "inventory": 6,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10391741333823",
@@ -2979,7 +3071,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10389998403903",
@@ -3011,7 +3104,8 @@
     "inventory": 0,
     "available": false
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10391658266943",
@@ -3043,7 +3137,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10390000795967",
@@ -3075,7 +3170,8 @@
     "inventory": 5,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10390050668863",
@@ -3109,7 +3205,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10390002663743",
@@ -3141,7 +3238,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10390007578943",
@@ -3164,7 +3262,8 @@
     "inventory": 1,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10405419090239",
@@ -3198,7 +3297,8 @@
     "inventory": 7,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10390010921279",
@@ -3230,7 +3330,8 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10388261667135",
@@ -3255,7 +3356,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10390012461375",
@@ -3287,7 +3389,8 @@
     "inventory": 1,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10390014230847",
@@ -3319,7 +3422,8 @@
     "inventory": 2,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  },
  {
   "id": "gid://shopify/Product/10390015869247",
@@ -3351,6 +3455,7 @@
     "inventory": 3,
     "available": true
    }
-  ]
+  ],
+  "shipping_weight_lb": 1
  }
 ]

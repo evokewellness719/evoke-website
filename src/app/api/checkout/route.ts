@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { products } from "@/lib/products";
+import { estimateShipping, isFlatRateEligible } from "@/lib/shipping";
 
 export const runtime = "nodejs";
 
@@ -22,7 +23,7 @@ export async function POST(req: NextRequest) {
       { status: 503 }
     );
   }
-  let body: { fulfillment?: string; items?: { variantId: string; qty: number }[] };
+  let body: { fulfillment?: string; zip?: string; items?: { variantId: string; qty: number }[] };
   try { body = await req.json(); } catch { return NextResponse.json({ error: "Invalid request." }, { status: 400 }); }
   const fulfillment = body.fulfillment === "pickup" ? "pickup" : "shipping";
   const items = Array.isArray(body.items) ? body.items.slice(0, 50) : [];
@@ -37,6 +38,8 @@ export async function POST(req: NextRequest) {
     "metadata[source]": "evokewellness.net",
   };
   let subtotal = 0;
+  let totalWeightLb = 0;
+  let flatRateEligible = true;
   for (let i = 0; i < items.length; i++) {
     const qty = Math.floor(Number(items[i].qty));
     const found = variantIndex.get(String(items[i].variantId));
@@ -46,6 +49,8 @@ export async function POST(req: NextRequest) {
     if (!variant.available || variant.inventory < qty)
       return NextResponse.json({ error: `"${product.title}" does not have ${qty} in stock.` }, { status: 409 });
     subtotal += variant.priceCents * qty;
+    totalWeightLb += (product.shipping_weight_lb || 1) * qty;
+    if (!isFlatRateEligible(product.title, product.shipping_weight_lb || 1)) flatRateEligible = false;
     const base = `line_items[${i}]`;
     params[`${base}[quantity]`] = String(qty);
     params[`${base}[price_data][currency]`] = "usd";
@@ -60,12 +65,23 @@ export async function POST(req: NextRequest) {
   }
 
   if (fulfillment === "shipping") {
-    // USPS Priority Mail, customer pays: $14.95 flat, free over $75
-    // (Joe approved Dec 31, 2026). No processing fee. Local pickup is free.
-    // Override in Vercel env: SHIPPING_STANDARD_CENTS, FREE_SHIPPING_THRESHOLD_CENTS.
-    const flat = Number(process.env.SHIPPING_STANDARD_CENTS || 1495);
-    const freeOver = Number(process.env.FREE_SHIPPING_THRESHOLD_CENTS || 7500);
-    const shippingCents = subtotal >= freeOver ? 0 : flat;
+    // USPS Priority Mail exact commercial rate by weight/zone from the ZIP
+    // entered on the cart page (Joe approved Dec 31, 2026: herbs 1 lb packed,
+    // salts 3-5 lb). Customer pays; free over $75; no processing fee; local
+    // pickup free. Missing/invalid ZIP falls back to $14.95 flat. Optional
+    // cap via SHIPPING_CAP_CENTS. Server recomputes; browser amount ignored.
+    const estimate = estimateShipping({
+      zip: typeof body.zip === "string" ? body.zip : null,
+      totalWeightLb,
+      subtotalCents: subtotal,
+      flatRateEligible,
+    });
+    const shippingCents = estimate.cents;
+    params["metadata[shipping_zip]"] = typeof body.zip === "string" ? body.zip.slice(0, 10) : "";
+    params["metadata[shipping_zone]"] = estimate.zone ? String(estimate.zone) : "fallback";
+    params["metadata[shipping_weight_lb]"] = String(estimate.billedWeightLb);
+    params["metadata[shipping_cents]"] = String(shippingCents);
+    params["metadata[shipping_basis]"] = estimate.basis;
     params["shipping_address_collection[allowed_countries][0]"] = "US";
     params["shipping_options[0][shipping_rate_data][type]"] = "fixed_amount";
     params["shipping_options[0][shipping_rate_data][fixed_amount][amount]"] = String(shippingCents);

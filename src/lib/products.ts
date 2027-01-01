@@ -7,6 +7,7 @@ export type Variant = {
 export type Product = {
   id: string; title: string; handle: string; category: string; tags: string[];
   description: string[]; images: string[]; needsCopyReview: boolean; variants: Variant[];
+  shipping_weight_lb: number;
 };
 
 export const products = data as Product[];

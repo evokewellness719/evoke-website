@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useCart } from "@/components/CartProvider";
 import { money } from "@/lib/money";
@@ -9,13 +9,30 @@ export default function CartPage() {
   const [fulfillment, setFulfillment] = useState<"shipping" | "pickup">("shipping");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [zip, setZip] = useState("");
+  const [estimate, setEstimate] = useState<{ cents: number; zone: number | null; billedWeightLb: number; basis: string } | null>(null);
+
+  useEffect(() => {
+    if (fulfillment !== "shipping" || items.length === 0) { setEstimate(null); return; }
+    const t = setTimeout(async () => {
+      try {
+        const res = await fetch("/api/shipping-estimate", {
+          method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ zip, items: items.map((i) => ({ variantId: i.variantId, qty: i.qty })) }),
+        });
+        const data = await res.json();
+        if (res.ok) setEstimate(data);
+      } catch { /* estimate is advisory; checkout recomputes */ }
+    }, 350);
+    return () => clearTimeout(t);
+  }, [zip, fulfillment, items]);
 
   async function checkout() {
     setBusy(true); setError("");
     try {
       const res = await fetch("/api/checkout", {
         method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ fulfillment, items: items.map((i) => ({ variantId: i.variantId, qty: i.qty })) }),
+        body: JSON.stringify({ fulfillment, zip, items: items.map((i) => ({ variantId: i.variantId, qty: i.qty })) }),
       });
       const data = await res.json();
       if (!res.ok || !data.url) throw new Error(data.error || "Checkout could not start.");
@@ -60,16 +77,39 @@ export default function CartPage() {
               <legend className="font-semibold mb-2">How would you like to get your order?</legend>
               <label className="flex gap-3 bg-forest-900 border border-white/10 rounded-2xl p-4 cursor-pointer">
                 <input type="radio" name="fulfillment" checked={fulfillment === "shipping"} onChange={() => setFulfillment("shipping")} />
-                <span><strong>Ship to me — USPS Priority Mail</strong><span className="block text-sm text-parchment-100/65">$14.95 flat, free on orders over $75.</span></span>
+                <span><strong>Ship to me — USPS Priority Mail</strong><span className="block text-sm text-parchment-100/65">Calculated by weight, free on orders over $75. Enter your ZIP for the exact rate.</span></span>
               </label>
               <label className="flex gap-3 bg-forest-900 border border-white/10 rounded-2xl p-4 cursor-pointer">
                 <input type="radio" name="fulfillment" checked={fulfillment === "pickup"} onChange={() => setFulfillment("pickup")} />
                 <span><strong>Local pickup — Colorado Springs</strong><span className="block text-sm text-parchment-100/65">Free. We will email you when it is ready.</span></span>
               </label>
             </fieldset>
+            {fulfillment === "shipping" && (
+              <div className="mt-5">
+                <label htmlFor="zip" className="font-semibold">Shipping ZIP code</label>
+                <input id="zip" inputMode="numeric" autoComplete="postal-code" maxLength={10}
+                  placeholder="e.g. 80906" value={zip}
+                  onChange={(e) => setZip(e.target.value.replace(/[^0-9-]/g, ""))}
+                  className="mt-2 w-full max-w-xs bg-forest-900 border border-white/15 rounded-xl px-4 py-3 text-parchment-100" />
+                {estimate && (
+                  <p className="text-sm text-parchment-100/70 mt-2">
+                    {estimate.cents === 0
+                      ? "Free USPS Priority Mail shipping on this order."
+                      : estimate.basis === "fallback-flat"
+                        ? `Enter a valid ZIP for your exact Priority Mail rate — otherwise shipping is ${money(estimate.cents)} flat.`
+                        : `USPS Priority Mail: ${money(estimate.cents)} (${estimate.billedWeightLb} lb, Zone ${estimate.zone}).`}
+                  </p>
+                )}
+              </div>
+            )}
             <div className="flex justify-between text-lg font-semibold mt-8">
               <span>Subtotal</span><span>{money(subtotalCents)}</span>
             </div>
+            {fulfillment === "shipping" && estimate && (
+              <div className="flex justify-between mt-2">
+                <span>Shipping</span><span>{estimate.cents === 0 ? "Free" : money(estimate.cents)}</span>
+              </div>
+            )}
             <p className="text-sm text-parchment-100/60 mt-1">Shipping and any tax are shown before you pay.</p>
             {error && <p role="alert" className="mt-4 bg-red-950 border border-red-400/40 text-red-100 rounded-xl p-4 text-sm">{error}</p>}
             <button disabled={busy} onClick={checkout}

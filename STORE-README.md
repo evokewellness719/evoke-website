@@ -17,11 +17,33 @@ before canceling Shopify.
 ## Optional
 - `STRIPE_TAX_ENABLED=true` — only after Stripe Tax is set up in the Stripe
   Dashboard (origin address + Colorado registration). Off by default.
-- `SHIPPING_STANDARD_CENTS` — flat USPS Priority Mail rate in cents (default 1495 = $14.95, Joe approved Dec 31, 2026; customer pays, no processing fee)
 - `FREE_SHIPPING_THRESHOLD_CENTS` — free shipping over this subtotal (default 7500 = $75). Local Colorado Springs pickup is free.
+- `SHIPPING_CAP_CENTS` — optional cap on the calculated Priority rate (unset = straight exact rate, no cap). Joe can set e.g. 1995 later.
+- `SHIPPING_FALLBACK_CENTS` — flat rate when the customer ZIP is missing/invalid (default 1495 = $14.95).
 
 ## Before go-live
-1. Shipping confirmed Dec 31, 2026: USPS Priority Mail $14.95 flat, free over $75, no processing fee, free local pickup.
+1. Shipping confirmed Dec 31, 2026: USPS Priority Mail exact commercial
+   (online-label) rate by weight/zone, customer pays, free over $75, no
+   processing fee, free local pickup. Cart page asks for ZIP and shows the
+   exact rate (`/api/shipping-estimate`); checkout recomputes server-side.
+   Missing/invalid ZIP falls back to $14.95 flat. Light orders (<=2 lb of
+   herbs/teas/bundles) are capped at the Padded Flat Rate Envelope price
+   ($12.84) — Joe must actually use that envelope for those orders.
+   Rates: USPS Notice 123 effective Oct 4, 2026 (holiday prices through
+   Jan 17, 2027), verified Dec 31, 2026 — UPDATE `src/lib/shipping.ts`
+   when USPS prices change (next change Jan 17, 2027) or customers will be
+   charged stale rates. Zone is estimated from the destination ZIP area;
+   dimensional weight (boxes over 1 cu ft) is NOT included — keep boxes
+   compact or the label can cost more than charged. Commercial rates assume
+   labels bought online (e.g. Pirate Ship); Post Office counter (retail)
+   prices are higher and would undercharge.
+   Weights (`shipping_weight_lb` per product): herbs/teas/bundles 1 lb
+   packed (Joe, Dec 31, 2026); salts 4 lb assumed (Joe said 3-5 lb: Black
+   Hawaiian, Dead Sea Mineral, Himalayan Pink, Sea Salt); estimates for Joe
+   to correct: Glass Pillar Ritual Candles 2 lb, Cherry Blossom Sugar Scrub
+   2 lb, Scented bath Soaks 3 lb, all 7 Magnesium Deodorant Sprays 1 lb,
+   Micellar Water / Rose Water Hydrosol / Oil of Oregano / Breathe Again
+   Essential Oil 1 lb. Shopify had no structured shipping weights.
 2. Decide sales tax: enable Stripe Tax or confirm existing filing covers it.
 3. Test a full checkout in Stripe test mode, then one small live order.
 4. Order notifications: Stripe emails receipts; fulfillment currently relies on

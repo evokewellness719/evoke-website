@@ -26,7 +26,7 @@ export default async function ShopPage({ searchParams }: { searchParams: Promise
         <h1 className="text-4xl md:text-5xl mt-2">Shop EVOKE</h1>
         <p className="text-parchment-100/75 mt-3 max-w-2xl">
           Botanical goods, books and handcrafted products from Colorado Springs.
-          USPS Priority Mail shipping is $14.95 flat, free on orders over $75 — or choose free local pickup in Colorado Springs at checkout.
+          USPS Priority Mail calculated at checkout by weight, free on orders over $75 — or choose free local pickup in Colorado Springs at checkout.
         </p>
         <form className="mt-8 flex flex-col sm:flex-row gap-3" action="/shop">
           <input name="q" defaultValue={q} placeholder="Search products…" aria-label="Search products"
