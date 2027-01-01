@@ -1,8 +1,11 @@
 # EVOKE store on evokewellness.net (preview branch)
 
 Replaces Shopify's online storefront. Catalog snapshot imported from Shopify
-Dec 31, 2026: 222 active products (`src/data/products.json`). Shopify itself
-is untouched. Product images still load from Shopify's CDN — migrate them
+Dec 31, 2026, trimmed same day per Joe: 105 products (`src/data/products.json`)
+— Joe's own tracked apothecary line only. Removed 97 BooksCloud books and
+20 Shopify-app products (supplements, mushroom drops/capsules, facial care,
+bath soaps, body care — all untracked-inventory, sell-when-out app listings).
+Shopify itself is untouched. Product images still load from Shopify's CDN — migrate them
 before canceling Shopify.
 
 ## Required Vercel environment variables (Production + Preview)
@@ -27,7 +30,7 @@ before canceling Shopify.
 5. Inventory is a snapshot — it does not decrement. Re-import or add stock
    tracking before relying on counts. Known mismatch: Cherry Blossom
    Magnesium Deodorant Spray shows 8 in Shopify vs 3 counted Dec 27.
-6. 17 product descriptions were replaced with neutral copy pending compliance
+6. 13 remaining product descriptions were replaced with neutral copy pending compliance
    review (clinical-claim terms). See branch commit / report for the list.
 7. In-person POS: Stripe Tap to Pay works on iPhone/Android phones, not iPad.
    For the iPad, use a Stripe Terminal reader (Reader M2 / WisePad 3, ~$59)
